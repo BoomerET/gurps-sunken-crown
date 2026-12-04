@@ -12,7 +12,6 @@
       "type": "text",
       "name": "Something from below",
       "description": "A dungeon monster loose on the surface; pick one from Level 2 or 3.",
-      "text": "<strong>Something from below.</strong> A dungeon monster loose on the surface; pick one from Level 2 or 3.",
       "img": "icons/svg/d20-black.svg",
       "range": [
         3,
@@ -21,6 +20,17 @@
       "weight": 1,
       "drawn": false,
       "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
       "_key": "!tables.results!VRRxI7hsb6sRlZGV.6Tn3oBFY3MxC6w0b"
     },
     {
@@ -28,7 +38,6 @@
       "type": "text",
       "name": "Hollow men (1d)",
       "description": "Near Gallow Tor; otherwise tracks and a dropped pick. @UUID[Compendium.gurps-sunken-crown.bestiary.Actor.xXVaJblkCZQrJcEY]{Hollow men}.",
-      "text": "<strong>Hollow men (1d).</strong> Near Gallow Tor; otherwise tracks and a dropped pick. @UUID[Compendium.gurps-sunken-crown.bestiary.Actor.xXVaJblkCZQrJcEY]{Hollow men}.",
       "img": "icons/svg/d20-black.svg",
       "range": [
         4,
@@ -37,6 +46,17 @@
       "weight": 1,
       "drawn": false,
       "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
       "_key": "!tables.results!VRRxI7hsb6sRlZGV.mUhxZFDLai2vWlKL"
     },
     {
@@ -44,7 +64,6 @@
       "type": "text",
       "name": "Bog lurker or black bear",
       "description": "Bog lurker in Marrowfen, black bear elsewhere. @UUID[Compendium.gurps-sunken-crown.bestiary.Actor.TAGjlQqwGqvPVFK0]{Bog Lurker} or @UUID[Compendium.gurps-sunken-crown.bestiary.Actor.10Lr489V5IVvKJ5y]{Black Bear}.",
-      "text": "<strong>Bog lurker or black bear.</strong> Bog lurker in Marrowfen, black bear elsewhere. @UUID[Compendium.gurps-sunken-crown.bestiary.Actor.TAGjlQqwGqvPVFK0]{Bog Lurker} or @UUID[Compendium.gurps-sunken-crown.bestiary.Actor.10Lr489V5IVvKJ5y]{Black Bear}.",
       "img": "icons/svg/d20-black.svg",
       "range": [
         5,
@@ -53,6 +72,17 @@
       "weight": 1,
       "drawn": false,
       "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
       "_key": "!tables.results!VRRxI7hsb6sRlZGV.jt6EsrvDDYf926PT"
     },
     {
@@ -60,7 +90,6 @@
       "type": "text",
       "name": "Lantern Company patrol (1d+2)",
       "description": "They want to know where you're going and what you found. @UUID[Compendium.gurps-sunken-crown.bestiary.Actor.bSDSmRrJkePjU1W7]{Lantern Company sellswords}.",
-      "text": "<strong>Lantern Company patrol (1d+2).</strong> They want to know where you're going and what you found. @UUID[Compendium.gurps-sunken-crown.bestiary.Actor.bSDSmRrJkePjU1W7]{Lantern Company sellswords}.",
       "img": "icons/svg/d20-black.svg",
       "range": [
         6,
@@ -69,6 +98,17 @@
       "weight": 1,
       "drawn": false,
       "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
       "_key": "!tables.results!VRRxI7hsb6sRlZGV.K4wIztCG3tThq6ms"
     },
     {
@@ -76,7 +116,6 @@
       "type": "text",
       "name": "Grey wolves (1d+2)",
       "description": "Hungry in winter, cautious otherwise. @UUID[Compendium.gurps-sunken-crown.bestiary.Actor.qvYlBCNDP1CY2ZO7]{Grey wolves}.",
-      "text": "<strong>Grey wolves (1d+2).</strong> Hungry in winter, cautious otherwise. @UUID[Compendium.gurps-sunken-crown.bestiary.Actor.qvYlBCNDP1CY2ZO7]{Grey wolves}.",
       "img": "icons/svg/d20-black.svg",
       "range": [
         7,
@@ -85,6 +124,17 @@
       "weight": 1,
       "drawn": false,
       "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
       "_key": "!tables.results!VRRxI7hsb6sRlZGV.4Bh9wznJsjFEVrxw"
     },
     {
@@ -92,7 +142,6 @@
       "type": "text",
       "name": "Crown ravens (1 flock)",
       "description": "They repeat words spoken in the dungeon. @UUID[Compendium.gurps-sunken-crown.bestiary.Actor.g22ScU4i24diQIO3]{Crown ravens}.",
-      "text": "<strong>Crown ravens (1 flock).</strong> They repeat words spoken in the dungeon. @UUID[Compendium.gurps-sunken-crown.bestiary.Actor.g22ScU4i24diQIO3]{Crown ravens}.",
       "img": "icons/svg/d20-black.svg",
       "range": [
         8,
@@ -101,6 +150,17 @@
       "weight": 1,
       "drawn": false,
       "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
       "_key": "!tables.results!VRRxI7hsb6sRlZGV.ZVbd99JqDKQB7WUN"
     },
     {
@@ -108,7 +168,6 @@
       "type": "text",
       "name": "Fen boar (1d÷2)",
       "description": "@UUID[Compendium.gurps-sunken-crown.bestiary.Actor.7qbgFLm0hjnVgZiQ]{Fen Boar}.",
-      "text": "<strong>Fen boar (1d÷2).</strong> @UUID[Compendium.gurps-sunken-crown.bestiary.Actor.7qbgFLm0hjnVgZiQ]{Fen Boar}.",
       "img": "icons/svg/d20-black.svg",
       "range": [
         9,
@@ -117,6 +176,17 @@
       "weight": 1,
       "drawn": false,
       "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
       "_key": "!tables.results!VRRxI7hsb6sRlZGV.lN1iCwAHlcWfiMe2"
     },
     {
@@ -124,7 +194,6 @@
       "type": "text",
       "name": "Travelers (1d)",
       "description": "Pilgrims, a peddler, or another delving crew.",
-      "text": "<strong>Travelers (1d).</strong> Pilgrims, a peddler, or another delving crew.",
       "img": "icons/svg/d20-black.svg",
       "range": [
         10,
@@ -133,6 +202,17 @@
       "weight": 1,
       "drawn": false,
       "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
       "_key": "!tables.results!VRRxI7hsb6sRlZGV.RvQ1oQJqqsWCDZAJ"
     },
     {
@@ -140,7 +220,6 @@
       "type": "text",
       "name": "Stoneback (1)",
       "description": "Grazing; leave it alone and it leaves you alone. @UUID[Compendium.gurps-sunken-crown.bestiary.Actor.NhHrsdYtWs04ZSo6]{Stoneback}.",
-      "text": "<strong>Stoneback (1).</strong> Grazing; leave it alone and it leaves you alone. @UUID[Compendium.gurps-sunken-crown.bestiary.Actor.NhHrsdYtWs04ZSo6]{Stoneback}.",
       "img": "icons/svg/d20-black.svg",
       "range": [
         11,
@@ -149,6 +228,17 @@
       "weight": 1,
       "drawn": false,
       "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
       "_key": "!tables.results!VRRxI7hsb6sRlZGV.M4gOzJYBpR7fgugY"
     },
     {
@@ -156,7 +246,6 @@
       "type": "text",
       "name": "Game (1d)",
       "description": "Red deer or hares; a Tracking roll for a free meal.",
-      "text": "<strong>Game (1d).</strong> Red deer or hares; a Tracking roll for a free meal.",
       "img": "icons/svg/d20-black.svg",
       "range": [
         12,
@@ -165,6 +254,17 @@
       "weight": 1,
       "drawn": false,
       "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
       "_key": "!tables.results!VRRxI7hsb6sRlZGV.D4DXCp5B6xVzPzTH"
     },
     {
@@ -172,7 +272,6 @@
       "type": "text",
       "name": "Grey wolves (1d+2)",
       "description": "@UUID[Compendium.gurps-sunken-crown.bestiary.Actor.qvYlBCNDP1CY2ZO7]{Grey wolves}.",
-      "text": "<strong>Grey wolves (1d+2).</strong> @UUID[Compendium.gurps-sunken-crown.bestiary.Actor.qvYlBCNDP1CY2ZO7]{Grey wolves}.",
       "img": "icons/svg/d20-black.svg",
       "range": [
         13,
@@ -181,6 +280,17 @@
       "weight": 1,
       "drawn": false,
       "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
       "_key": "!tables.results!VRRxI7hsb6sRlZGV.RwCyLNfWCsWdmz6d"
     },
     {
@@ -188,7 +298,6 @@
       "type": "text",
       "name": "Culvert bandits (1d+1)",
       "description": "Ambush from a road culvert; Per-2 to spot. @UUID[Compendium.gurps-sunken-crown.bestiary.Actor.bSDSmRrJkePjU1W7]{Culvert bandits}.",
-      "text": "<strong>Culvert bandits (1d+1).</strong> Ambush from a road culvert; Per-2 to spot. @UUID[Compendium.gurps-sunken-crown.bestiary.Actor.bSDSmRrJkePjU1W7]{Culvert bandits}.",
       "img": "icons/svg/d20-black.svg",
       "range": [
         14,
@@ -197,6 +306,17 @@
       "weight": 1,
       "drawn": false,
       "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
       "_key": "!tables.results!VRRxI7hsb6sRlZGV.Tj6MgHNNYtQjsbMR"
     },
     {
@@ -204,7 +324,6 @@
       "type": "text",
       "name": "Bat swarm or Crown ravens",
       "description": "Bat swarm at dusk or night, ravens by day. @UUID[Compendium.gurps-sunken-crown.bestiary.Actor.Amt9CZF6zegAy7Gq]{Bat Swarm} or @UUID[Compendium.gurps-sunken-crown.bestiary.Actor.g22ScU4i24diQIO3]{Crown ravens}.",
-      "text": "<strong>Bat swarm or Crown ravens.</strong> Bat swarm at dusk or night, ravens by day. @UUID[Compendium.gurps-sunken-crown.bestiary.Actor.Amt9CZF6zegAy7Gq]{Bat Swarm} or @UUID[Compendium.gurps-sunken-crown.bestiary.Actor.g22ScU4i24diQIO3]{Crown ravens}.",
       "img": "icons/svg/d20-black.svg",
       "range": [
         15,
@@ -213,6 +332,17 @@
       "weight": 1,
       "drawn": false,
       "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
       "_key": "!tables.results!VRRxI7hsb6sRlZGV.IFY7NkcTNSrxfgYU"
     },
     {
@@ -220,7 +350,6 @@
       "type": "text",
       "name": "Black bear (1)",
       "description": "@UUID[Compendium.gurps-sunken-crown.bestiary.Actor.10Lr489V5IVvKJ5y]{Black Bear}.",
-      "text": "<strong>Black bear (1).</strong> @UUID[Compendium.gurps-sunken-crown.bestiary.Actor.10Lr489V5IVvKJ5y]{Black Bear}.",
       "img": "icons/svg/d20-black.svg",
       "range": [
         16,
@@ -229,6 +358,17 @@
       "weight": 1,
       "drawn": false,
       "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
       "_key": "!tables.results!VRRxI7hsb6sRlZGV.GTyRjefvbvL7KPbx"
     },
     {
@@ -236,7 +376,6 @@
       "type": "text",
       "name": "Stoneback herd (1d+1)",
       "description": "@UUID[Compendium.gurps-sunken-crown.bestiary.Actor.NhHrsdYtWs04ZSo6]{Stonebacks}.",
-      "text": "<strong>Stoneback herd (1d+1).</strong> @UUID[Compendium.gurps-sunken-crown.bestiary.Actor.NhHrsdYtWs04ZSo6]{Stonebacks}.",
       "img": "icons/svg/d20-black.svg",
       "range": [
         17,
@@ -245,6 +384,17 @@
       "weight": 1,
       "drawn": false,
       "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
       "_key": "!tables.results!VRRxI7hsb6sRlZGV.6rTl1JmkXtilJqat"
     },
     {
@@ -252,7 +402,6 @@
       "type": "text",
       "name": "Old Pell or a unique encounter",
       "description": "A good moment for a hook.",
-      "text": "<strong>Old Pell or a unique encounter.</strong> A good moment for a hook.",
       "img": "icons/svg/d20-black.svg",
       "range": [
         18,
@@ -261,6 +410,17 @@
       "weight": 1,
       "drawn": false,
       "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
       "_key": "!tables.results!VRRxI7hsb6sRlZGV.ImKyOaPJ05FiY88x"
     }
   ],
@@ -270,5 +430,16 @@
     "default": 0
   },
   "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": null,
+    "systemVersion": null,
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
   "_key": "!tables!VRRxI7hsb6sRlZGV"
 }

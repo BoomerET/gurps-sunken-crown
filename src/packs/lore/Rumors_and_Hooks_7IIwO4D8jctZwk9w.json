@@ -19,6 +19,25 @@
         "default": -1
       },
       "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "system": {},
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
       "_key": "!journal.pages!7IIwO4D8jctZwk9w.oQ99mKcsATwcWkZI"
     },
     {
@@ -38,6 +57,25 @@
         "default": -1
       },
       "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "system": {},
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
       "_key": "!journal.pages!7IIwO4D8jctZwk9w.qno6kUeaF4nbrFQU"
     }
   ],
@@ -48,5 +86,16 @@
   },
   "flags": {},
   "categories": [],
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": null,
+    "systemVersion": null,
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
   "_key": "!journal!7IIwO4D8jctZwk9w"
 }

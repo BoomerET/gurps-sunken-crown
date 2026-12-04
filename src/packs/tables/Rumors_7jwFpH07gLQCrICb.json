@@ -12,7 +12,6 @@
       "type": "text",
       "name": "The temple bell rang on its own the night the city sank",
       "description": "True.",
-      "text": "<strong>The temple bell rang on its own the night the city sank.</strong> True.",
       "img": "icons/svg/d20-black.svg",
       "range": [
         3,
@@ -21,6 +20,17 @@
       "weight": 3,
       "drawn": false,
       "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
       "_key": "!tables.results!7jwFpH07gLQCrICb.dFv2ugPKdNszX2Y1"
     },
     {
@@ -28,7 +38,6 @@
       "type": "text",
       "name": "Brannoc Tull found a crown down there and sold it in secret",
       "description": "False; he found a signet and kept it.",
-      "text": "<strong>Brannoc Tull found a crown down there and sold it in secret.</strong> False; he found a signet and kept it.",
       "img": "icons/svg/d20-black.svg",
       "range": [
         6,
@@ -37,6 +46,17 @@
       "weight": 2,
       "drawn": false,
       "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
       "_key": "!tables.results!7jwFpH07gLQCrICb.86SfOZYoYcCFBwoe"
     },
     {
@@ -44,7 +64,6 @@
       "type": "text",
       "name": "The silver mine on Gallow Tor still has a rich seam nobody finished",
       "description": "True, past the hollow men.",
-      "text": "<strong>The silver mine on Gallow Tor still has a rich seam nobody finished.</strong> True, past the hollow men.",
       "img": "icons/svg/d20-black.svg",
       "range": [
         8,
@@ -53,6 +72,17 @@
       "weight": 2,
       "drawn": false,
       "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
       "_key": "!tables.results!7jwFpH07gLQCrICb.24Lhe9JIQrbx2w5e"
     },
     {
@@ -60,7 +90,6 @@
       "type": "text",
       "name": "Sergeant Venn pays $50 for a hollow man's skull",
       "description": "True.",
-      "text": "<strong>Sergeant Venn pays $50 for a hollow man's skull.</strong> True.",
       "img": "icons/svg/d20-black.svg",
       "range": [
         10,
@@ -69,6 +98,17 @@
       "weight": 2,
       "drawn": false,
       "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
       "_key": "!tables.results!7jwFpH07gLQCrICb.znMRZHa498k7Z3dH"
     },
     {
@@ -76,7 +116,6 @@
       "type": "text",
       "name": "The ravens talk in dead men's voices",
       "description": "True, but they repeat the living too.",
-      "text": "<strong>The ravens talk in dead men's voices.</strong> True, but they repeat the living too.",
       "img": "icons/svg/d20-black.svg",
       "range": [
         12,
@@ -85,6 +124,17 @@
       "weight": 2,
       "drawn": false,
       "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
       "_key": "!tables.results!7jwFpH07gLQCrICb.lebksUti7jTIJA4T"
     },
     {
@@ -92,7 +142,6 @@
       "type": "text",
       "name": "There's a back way in through the fen, if you can hold your breath",
       "description": "True (Drowned Culvert).",
-      "text": "<strong>There's a back way in through the fen, if you can hold your breath.</strong> True (Drowned Culvert).",
       "img": "icons/svg/d20-black.svg",
       "range": [
         14,
@@ -101,6 +150,17 @@
       "weight": 2,
       "drawn": false,
       "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
       "_key": "!tables.results!7jwFpH07gLQCrICb.lzMJWMUAcQQsYPQ5"
     },
     {
@@ -108,7 +168,6 @@
       "type": "text",
       "name": "King Aldric isn't dead; he's still down there, bargaining",
       "description": "Partly true.",
-      "text": "<strong>King Aldric isn't dead; he's still down there, bargaining.</strong> Partly true.",
       "img": "icons/svg/d20-black.svg",
       "range": [
         16,
@@ -117,6 +176,17 @@
       "weight": 3,
       "drawn": false,
       "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
       "_key": "!tables.results!7jwFpH07gLQCrICb.Pq29FpTEZ9RIdY3E"
     }
   ],
@@ -126,5 +196,16 @@
     "default": 0
   },
   "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": null,
+    "systemVersion": null,
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
   "_key": "!tables!7jwFpH07gLQCrICb"
 }

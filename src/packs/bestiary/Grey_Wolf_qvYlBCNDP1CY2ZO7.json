@@ -540,7 +540,7 @@
   },
   "items": [],
   "effects": [],
-  "folder": null,
+  "folder": "Iw0uNZiTuHk8G9NK",
   "ownership": {
     "default": 0,
     "QMHRjvi4CK64aBSG": 3
@@ -555,12 +555,12 @@
     "systemId": "gurps",
     "systemVersion": "0.18.27",
     "createdTime": 1796410976044,
-    "modifiedTime": 1796410976057,
+    "modifiedTime": 1796416879403,
     "lastModifiedBy": "QMHRjvi4CK64aBSG",
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null
   },
-  "sort": 0,
+  "sort": 103125,
   "_key": "!actors!qvYlBCNDP1CY2ZO7"
 }

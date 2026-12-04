@@ -19,6 +19,25 @@
         "default": -1
       },
       "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "system": {},
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
       "_key": "!journal.pages!G8kraA4B7Y7ZdD9z.Ntx4PSkAUl49BxWm"
     }
   ],
@@ -29,5 +48,16 @@
   },
   "flags": {},
   "categories": [],
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": null,
+    "systemVersion": null,
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
   "_key": "!journal!G8kraA4B7Y7ZdD9z"
 }
