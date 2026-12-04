@@ -34,15 +34,18 @@ https://github.com/BoomerET/gurps-sunken-crown/releases/latest/download/module.j
 
 Content lives as JSON in `src/packs/`.  The compiled compendium databases in `packs/` are build output and aren't committed.
 
+Run these on the Foundry server, from the repo, as your normal user (not root):
+
 ```
 npm install
 npm run build    # src/packs -> packs (compendium databases)
-npm run unpack   # packs -> src/packs (after editing content in Foundry)
+npm run deploy   # build, then install the module into Foundry
+npm run pull     # copy compendiums edited in Foundry back into src/packs
 ```
 
-Close the world in Foundry before running either command, because Foundry locks the databases while they're open.
+`deploy` and `pull` refuse to run while a world has the compendiums open, so return to Setup first.  `deploy` also refuses if the server's compendiums have been edited in Foundry since your last pull or deploy, so you can't overwrite that work by accident.  Run `npm run pull` first, or `npm run deploy -- --force` to overwrite the server's copy anyway.
 
-To test locally, put this folder (or a link to it) in your Foundry `Data/modules/` directory, run `npm run build`, and enable the module in a GURPS world.
+The scripts assume Foundry keeps its data in `/var/lib/foundryvtt/data/Data` and runs as the `foundry` user.  If yours differs, edit the two settings at the top of `scripts/sync-lib.sh`.
 
 ## Releasing
 

@@ -6,7 +6,9 @@
   "description": "Build tooling for The Sunken Crown Foundry VTT module",
   "scripts": {
     "build": "node scripts/packs.mjs pack",
-    "unpack": "node scripts/packs.mjs unpack"
+    "unpack": "node scripts/packs.mjs unpack",
+    "deploy": "bash scripts/deploy.sh",
+    "pull": "bash scripts/pull-packs.sh"
   },
   "devDependencies": {
     "@foundryvtt/foundryvtt-cli": "^3.0.5"

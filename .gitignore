@@ -4,3 +4,4 @@ module.zip
 *.log
 .DS_Store
 Thumbs.db
+.sync/
