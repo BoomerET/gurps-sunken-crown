@@ -1,0 +1,274 @@
+{
+  "_id": "VRRxI7hsb6sRlZGV",
+  "_key": "!tables!VRRxI7hsb6sRlZGV",
+  "name": "Surface Encounters",
+  "description": "Roll when an encounter check succeeds in the Varrow Hills.",
+  "img": "icons/svg/d20-grey.svg",
+  "formula": "3d6",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "6Tn3oBFY3MxC6w0b",
+      "_key": "!tables.results!VRRxI7hsb6sRlZGV.6Tn3oBFY3MxC6w0b",
+      "type": "text",
+      "name": "Something from below",
+      "description": "A dungeon monster loose on the surface; pick one from Level 2 or 3.",
+      "text": "<strong>Something from below.</strong> A dungeon monster loose on the surface; pick one from Level 2 or 3.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        3,
+        3
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "mUhxZFDLai2vWlKL",
+      "_key": "!tables.results!VRRxI7hsb6sRlZGV.mUhxZFDLai2vWlKL",
+      "type": "text",
+      "name": "Hollow men (1d)",
+      "description": "Near Gallow Tor; otherwise tracks and a dropped pick.",
+      "text": "<strong>Hollow men (1d).</strong> Near Gallow Tor; otherwise tracks and a dropped pick.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        4,
+        4
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "jt6EsrvDDYf926PT",
+      "_key": "!tables.results!VRRxI7hsb6sRlZGV.jt6EsrvDDYf926PT",
+      "type": "text",
+      "name": "Bog lurker or black bear",
+      "description": "Bog lurker in Marrowfen, black bear elsewhere.",
+      "text": "<strong>Bog lurker or black bear.</strong> Bog lurker in Marrowfen, black bear elsewhere.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        5,
+        5
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "K4wIztCG3tThq6ms",
+      "_key": "!tables.results!VRRxI7hsb6sRlZGV.K4wIztCG3tThq6ms",
+      "type": "text",
+      "name": "Lantern Company patrol (1d+2)",
+      "description": "They want to know where you're going and what you found.",
+      "text": "<strong>Lantern Company patrol (1d+2).</strong> They want to know where you're going and what you found.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        6,
+        6
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "4Bh9wznJsjFEVrxw",
+      "_key": "!tables.results!VRRxI7hsb6sRlZGV.4Bh9wznJsjFEVrxw",
+      "type": "text",
+      "name": "Grey wolves (1d+2)",
+      "description": "Hungry in winter, cautious otherwise.",
+      "text": "<strong>Grey wolves (1d+2).</strong> Hungry in winter, cautious otherwise.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        7,
+        7
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "ZVbd99JqDKQB7WUN",
+      "_key": "!tables.results!VRRxI7hsb6sRlZGV.ZVbd99JqDKQB7WUN",
+      "type": "text",
+      "name": "Crown ravens (1 flock)",
+      "description": "They repeat words spoken in the dungeon.",
+      "text": "<strong>Crown ravens (1 flock).</strong> They repeat words spoken in the dungeon.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        8,
+        8
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "lN1iCwAHlcWfiMe2",
+      "_key": "!tables.results!VRRxI7hsb6sRlZGV.lN1iCwAHlcWfiMe2",
+      "type": "text",
+      "name": "Fen boar (1d÷2)",
+      "description": "",
+      "text": "Fen boar (1d÷2)",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        9,
+        9
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "RvQ1oQJqqsWCDZAJ",
+      "_key": "!tables.results!VRRxI7hsb6sRlZGV.RvQ1oQJqqsWCDZAJ",
+      "type": "text",
+      "name": "Travelers (1d)",
+      "description": "Pilgrims, a peddler, or another delving crew.",
+      "text": "<strong>Travelers (1d).</strong> Pilgrims, a peddler, or another delving crew.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        10,
+        10
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "M4gOzJYBpR7fgugY",
+      "_key": "!tables.results!VRRxI7hsb6sRlZGV.M4gOzJYBpR7fgugY",
+      "type": "text",
+      "name": "Stoneback (1)",
+      "description": "Grazing; leave it alone and it leaves you alone.",
+      "text": "<strong>Stoneback (1).</strong> Grazing; leave it alone and it leaves you alone.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        11,
+        11
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "D4DXCp5B6xVzPzTH",
+      "_key": "!tables.results!VRRxI7hsb6sRlZGV.D4DXCp5B6xVzPzTH",
+      "type": "text",
+      "name": "Game (1d)",
+      "description": "Red deer or hares; a Tracking roll for a free meal.",
+      "text": "<strong>Game (1d).</strong> Red deer or hares; a Tracking roll for a free meal.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        12,
+        12
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "RwCyLNfWCsWdmz6d",
+      "_key": "!tables.results!VRRxI7hsb6sRlZGV.RwCyLNfWCsWdmz6d",
+      "type": "text",
+      "name": "Grey wolves (1d+2)",
+      "description": "",
+      "text": "Grey wolves (1d+2)",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        13,
+        13
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "Tj6MgHNNYtQjsbMR",
+      "_key": "!tables.results!VRRxI7hsb6sRlZGV.Tj6MgHNNYtQjsbMR",
+      "type": "text",
+      "name": "Culvert bandits (1d+1)",
+      "description": "Ambush from a road culvert; Per-2 to spot.",
+      "text": "<strong>Culvert bandits (1d+1).</strong> Ambush from a road culvert; Per-2 to spot.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        14,
+        14
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "IFY7NkcTNSrxfgYU",
+      "_key": "!tables.results!VRRxI7hsb6sRlZGV.IFY7NkcTNSrxfgYU",
+      "type": "text",
+      "name": "Bat swarm or Crown ravens",
+      "description": "Bat swarm at dusk or night, ravens by day.",
+      "text": "<strong>Bat swarm or Crown ravens.</strong> Bat swarm at dusk or night, ravens by day.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        15,
+        15
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "GTyRjefvbvL7KPbx",
+      "_key": "!tables.results!VRRxI7hsb6sRlZGV.GTyRjefvbvL7KPbx",
+      "type": "text",
+      "name": "Black bear (1)",
+      "description": "",
+      "text": "Black bear (1)",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        16,
+        16
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "6rTl1JmkXtilJqat",
+      "_key": "!tables.results!VRRxI7hsb6sRlZGV.6rTl1JmkXtilJqat",
+      "type": "text",
+      "name": "Stoneback herd (1d+1)",
+      "description": "",
+      "text": "Stoneback herd (1d+1)",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        17,
+        17
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "ImKyOaPJ05FiY88x",
+      "_key": "!tables.results!VRRxI7hsb6sRlZGV.ImKyOaPJ05FiY88x",
+      "type": "text",
+      "name": "Old Pell or a unique encounter",
+      "description": "A good moment for a hook.",
+      "text": "<strong>Old Pell or a unique encounter.</strong> A good moment for a hook.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        18,
+        18
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {}
+    }
+  ],
+  "folder": null,
+  "sort": 100000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

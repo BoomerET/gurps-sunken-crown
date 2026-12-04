@@ -1,0 +1,70 @@
+{
+  "_id": "3lKaXE3B1IeFqaq9",
+  "_key": "!journal!3lKaXE3B1IeFqaq9",
+  "name": "Hollin's Ford and Rimcamp",
+  "pages": [
+    {
+      "_id": "iylbBHZglbgVj2WT",
+      "_key": "!journal.pages!3lKaXE3B1IeFqaq9.iylbBHZglbgVj2WT",
+      "name": "Hollin's Ford",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>Hollin's Ford is the party's home base: about 400 people, a ford on the River Tam, and an economy that now runs on delvers.</p><p><strong>Hollin's Ford (TL3, Status 0 town).</strong>  Walled on three sides, with the river on the fourth.  Equipment is sold at Basic Set list prices, except rope, lanterns and oil, which cost 1.5× because delvers keep buying them out.  Services include a temple, a smith, an inn and a fence.</p>",
+        "format": 1
+      },
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    },
+    {
+      "_id": "RewAfDS8VeGZKKZp",
+      "_key": "!journal.pages!3lKaXE3B1IeFqaq9.RewAfDS8VeGZKKZp",
+      "name": "Rimcamp",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>Thirty-odd tents and a timber palisade at the head of the Rim Stair.  The Lantern Company runs it and charges a toll to use the stair.  Prices are 2× list, but a healer is on hand and rumors are fresh.</p>",
+        "format": 1
+      },
+      "sort": 200000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    },
+    {
+      "_id": "c9Zrdq6FVsihP3pR",
+      "_key": "!journal.pages!3lKaXE3B1IeFqaq9.c9Zrdq6FVsihP3pR",
+      "name": "NPCs",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<table><thead><tr><th>NPC</th><th>Where</th><th>Role</th><th>What they want</th></tr></thead><tbody><tr><td>Mother Ashe</td><td>Temple of the Lantern, Hollin's Ford</td><td>Elderly priestess and healer</td><td>To keep the Bell-Well sealed; she knows what it leads to</td></tr><tr><td>Brannoc Tull</td><td>Rimcamp</td><td>Captain of the Lantern Company, a rival delving crew</td><td>A monopoly on the Rim Stair, and the first look at anything good</td></tr><tr><td>Sergeant Orla Venn</td><td>Town gatehouse</td><td>Commands the lord's 12-man garrison</td><td>To keep delvers' trouble out of town; she pays bounties on monster heads</td></tr><tr><td>Wynn Hask</td><td>The Crooked Lamp inn</td><td>Innkeeper, outfitter and quiet fence</td><td>Buys loot at 40% of value and asks no questions; sells maps of doubtful accuracy</td></tr><tr><td>Old Pell</td><td>A shack on the fen edge</td><td>Hermit, former miner at Gallow Tor</td><td>Wants someone to bring back his brother's body from the Miner's Adit</td></tr><tr><td>Sister Ide</td><td>Rimcamp</td><td>Lantern Company healer</td><td>Secretly wants out of the company; she'll trade information for passage away</td></tr></tbody></table>",
+        "format": 1
+      },
+      "sort": 300000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    }
+  ],
+  "folder": null,
+  "sort": 300000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

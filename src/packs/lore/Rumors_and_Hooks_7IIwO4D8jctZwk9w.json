@@ -1,0 +1,51 @@
+{
+  "_id": "7IIwO4D8jctZwk9w",
+  "_key": "!journal!7IIwO4D8jctZwk9w",
+  "name": "Rumors and Hooks",
+  "pages": [
+    {
+      "_id": "oQ99mKcsATwcWkZI",
+      "_key": "!journal.pages!7IIwO4D8jctZwk9w.oQ99mKcsATwcWkZI",
+      "name": "Rumors",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>Give each new player one rumor from the Rumors roll table.  Players can buy more at the Crooked Lamp for a round of drinks ($5) and a successful Carousing roll.</p><table><thead><tr><th>3d</th><th>Rumor</th><th>True?</th></tr></thead><tbody><tr><td>3–5</td><td>\"The temple bell rang on its own the night the city sank.\"</td><td>True</td></tr><tr><td>6–7</td><td>\"Brannoc Tull found a crown down there and sold it in secret.\"</td><td>False; he found a signet and kept it</td></tr><tr><td>8–9</td><td>\"The silver mine on Gallow Tor still has a rich seam nobody finished.\"</td><td>True, past the hollow men</td></tr><tr><td>10–11</td><td>\"Sergeant Venn pays $50 for a hollow man's skull.\"</td><td>True</td></tr><tr><td>12–13</td><td>\"The ravens talk in dead men's voices.\"</td><td>True, but they repeat the living too</td></tr><tr><td>14–15</td><td>\"There's a back way in through the fen, if you can hold your breath.\"</td><td>True (Drowned Culvert)</td></tr><tr><td>16–18</td><td>\"King Aldric isn't dead.  He's still down there, bargaining.\"</td><td>Partly true</td></tr></tbody></table>",
+        "format": 1
+      },
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    },
+    {
+      "_id": "qno6kUeaF4nbrFQU",
+      "_key": "!journal.pages!7IIwO4D8jctZwk9w.qno6kUeaF4nbrFQU",
+      "name": "Starting Hooks",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<ul><li>Old Pell asks the party to bring his brother's body back from the Miner's Adit.</li><li>Sister Ide quietly offers a copy of the Lantern Company's map of Level 1 in return for passage out of Rimcamp.</li><li>Sergeant Venn posts bounties after something drags a shepherd into the Crown.</li></ul>",
+        "format": 1
+      },
+      "sort": 200000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    }
+  ],
+  "folder": null,
+  "sort": 600000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

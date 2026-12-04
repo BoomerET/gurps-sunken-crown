@@ -1,0 +1,32 @@
+{
+  "_id": "G8kraA4B7Y7ZdD9z",
+  "_key": "!journal!G8kraA4B7Y7ZdD9z",
+  "name": "Premise and Assumptions",
+  "pages": [
+    {
+      "_id": "Ntx4PSkAUl49BxWm",
+      "_key": "!journal.pages!G8kraA4B7Y7ZdD9z.Ntx4PSkAUl49BxWm",
+      "name": "Premise",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>The Sunken Crown is a vast sinkhole where a sorcerer-king's citadel dropped into the earth three centuries ago, and the ruin keeps going down.  Six ways in, a frontier town on the doorstep and a rival company of delvers give the players reasons to come back again and again.</p><ul><li><strong>Backstory (GM only):</strong> King Aldric Varrow bound something beneath his citadel to power his wards.  When he tried to break the bargain, the ground opened and swallowed the city whole.  The thing below is still bound, and still bargaining.</li><li><strong>System:</strong> GURPS 4th Edition, Basic Set only.  Creature stats are original builds in Basic Set format.</li><li><strong>Setting:</strong> TL3 medieval fantasy, standard Basic Set magic, low to moderate mana outside the dungeon and normal mana inside.</li><li><strong>Tone:</strong> Classic exploration and loot, with a slow mystery about what sank the city.</li><li><strong>Scale:</strong> Planned for 10+ dungeon levels.</li></ul>",
+        "format": 1
+      },
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    }
+  ],
+  "folder": null,
+  "sort": 100000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

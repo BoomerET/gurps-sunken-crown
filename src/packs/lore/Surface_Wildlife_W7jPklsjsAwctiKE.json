@@ -1,0 +1,203 @@
+{
+  "_id": "W7jPklsjsAwctiKE",
+  "_key": "!journal!W7jPklsjsAwctiKE",
+  "name": "Surface Wildlife",
+  "pages": [
+    {
+      "_id": "CRBZtRMSprH9PKJx",
+      "_key": "!journal.pages!W7jPklsjsAwctiKE.CRBZtRMSprH9PKJx",
+      "name": "Encounter Checks",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>Check for an encounter every 4 hours of travel and once a night: roll 3d, and an encounter happens on 6 or less (8 or less at night, in Marrowfen, or within a mile of the rim).  Then roll on the Surface Encounters roll table.</p>",
+        "format": 1
+      },
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    },
+    {
+      "_id": "NwQ0ued1GuxHfZTw",
+      "_key": "!journal.pages!W7jPklsjsAwctiKE.NwQ0ued1GuxHfZTw",
+      "name": "Grey wolf",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>ST 9, DX 12, IQ 4, HT 12.  HP 9, Will 10, Per 13, FP 12.  Speed 6.00, Move 9.  Dodge 9.  DR 1.  Bite (14): 1d-2 cut.  Traits: Discriminatory Smell, Night Vision 2, Quadruped.  Skills: Brawling-14, Stealth-13, Tracking-14.  Fights as a pack: two or three circle to attack from the sides.</p>",
+        "format": 1
+      },
+      "sort": 200000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    },
+    {
+      "_id": "W6B70evVELE7rKnO",
+      "_key": "!journal.pages!W7jPklsjsAwctiKE.W6B70evVELE7rKnO",
+      "name": "Fen boar",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>ST 14, DX 10, IQ 4, HT 12.  HP 15, Will 12, Per 12, FP 12.  Speed 5.50, Move 8.  Dodge 8.  DR 2.  Tusks (12): 1d+1 cut.  Traits: Hard to Kill 2, High Pain Threshold, Bad Temper.  Charges on sight and keeps fighting until it falls.</p>",
+        "format": 1
+      },
+      "sort": 300000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    },
+    {
+      "_id": "B13txRVtl9JMa0DL",
+      "_key": "!journal.pages!W7jPklsjsAwctiKE.B13txRVtl9JMa0DL",
+      "name": "Black bear",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>ST 16, DX 10, IQ 4, HT 12.  HP 20, Will 11, Per 12, FP 12.  Speed 5.50, Move 7.  SM +1.  Dodge 8.  DR 2.  Bite (12): 1d+1 cut; Claw (12): 1d+1 cut.  Traits: Discriminatory Smell, High Pain Threshold.  Usually bluffs and backs off; a sow with cubs doesn't.</p>",
+        "format": 1
+      },
+      "sort": 400000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    },
+    {
+      "_id": "Ee6Zy8oniqT2vEUS",
+      "_key": "!journal.pages!W7jPklsjsAwctiKE.Ee6Zy8oniqT2vEUS",
+      "name": "Stoneback",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>A cow-sized armored lizard that grazes the tors.  ST 18, DX 9, IQ 2, HT 13.  HP 22, Will 10, Per 10, FP 13.  Speed 5.50, Move 4.  SM +1.  Dodge 8.  DR 5 on the back, 2 on the belly.  Bite (11): 1d+2 cut; Tail sweep (11, reach 1–2): 2d cr, with knockback.  Only fights when cornered or when someone gets between it and its young.  A whole hide sells for $200 to the armorer in town.</p>",
+        "format": 1
+      },
+      "sort": 500000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    },
+    {
+      "_id": "rIdreBMKIGItijHB",
+      "_key": "!journal.pages!W7jPklsjsAwctiKE.rIdreBMKIGItijHB",
+      "name": "Bog lurker",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>A leech as long as a man, ambushing from the fen pools.  ST 15, DX 11, IQ 2, HT 13.  HP 15, Will 10, Per 11, FP 13.  Speed 6.00, Move 2 on land, 7 in water.  SM +1.  Dodge 9.  DR 1.  Bite (13): 1d+1 cut, and it latches on as a grapple.  Each turn after it latches on, it drains 1 HP and tries to drag its victim underwater (a Quick Contest of ST).  Skills: Stealth-15 in water.  Fire or salt makes it let go.</p>",
+        "format": 1
+      },
+      "sort": 600000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    },
+    {
+      "_id": "SkweNYK4YHVobXUM",
+      "_key": "!journal.pages!W7jPklsjsAwctiKE.SkweNYK4YHVobXUM",
+      "name": "Crown raven flock",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>Treat as a swarm: Move 14 flying, attacks one target for 1d-2 cut a turn, and breaks up after taking 8 HP.  They rarely attack.  More often they sit on rocks and repeat, in a stolen voice, words spoken somewhere down in the dungeon.</p>",
+        "format": 1
+      },
+      "sort": 700000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    },
+    {
+      "_id": "aCRj2F7tHNOTgZRD",
+      "_key": "!journal.pages!W7jPklsjsAwctiKE.aCRj2F7tHNOTgZRD",
+      "name": "Bat swarm",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>Move 8 flying.  Everyone in the area takes 1d-3 cut a turn and has -2 to all rolls while inside it.  Breaks up after taking 10 HP.  They pour out of the Raven Chimney every dusk.</p>",
+        "format": 1
+      },
+      "sort": 800000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    },
+    {
+      "_id": "q0EWNDs0mRS5TDTz",
+      "_key": "!journal.pages!W7jPklsjsAwctiKE.q0EWNDs0mRS5TDTz",
+      "name": "Hollow man",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>A dead silver miner from the Miner's Adit.  ST 11, DX 10, IQ 6, HT 11.  HP 15, Will 8, Per 8.  Speed 5.25, Move 4.  Dodge 8, Parry 8.  DR 1.  Mining pick (12): 1d+2 imp; Grab (12): grapple.  Traits: Unliving, Doesn't Breathe, Doesn't Eat or Drink, Doesn't Sleep, High Pain Threshold, Indomitable, Immunity to Metabolic Hazards.  A steady lantern held toward one forces a Will roll; if it fails, it won't step into the light that turn.</p>",
+        "format": 1
+      },
+      "sort": 900000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    },
+    {
+      "_id": "2TyLws0iAtp99oNo",
+      "_key": "!journal.pages!W7jPklsjsAwctiKE.2TyLws0iAtp99oNo",
+      "name": "Culvert bandit or Lantern Company sellsword",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>ST 11, DX 11, IQ 10, HT 11.  HP 11, Will 10, Per 10, FP 11.  Speed 5.50, Move 5.  Dodge 8, Parry 9, Block 9.  DR 2 (leather).  Shortsword (Broadsword-13): 1d+1 cut or 1d imp; Short bow (Bow-12): 1d-1 imp.  Skills: Shield-12, Stealth-11.  Run when half of them are down.</p>",
+        "format": 1
+      },
+      "sort": 1000000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    }
+  ],
+  "folder": null,
+  "sort": 500000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

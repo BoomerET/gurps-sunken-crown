@@ -1,0 +1,70 @@
+{
+  "_id": "DtE22vyL1DY6fOWi",
+  "_key": "!journal!DtE22vyL1DY6fOWi",
+  "name": "The Varrow Hills",
+  "pages": [
+    {
+      "_id": "5PCbJZELEip7huPf",
+      "_key": "!journal.pages!DtE22vyL1DY6fOWi.5PCbJZELEip7huPf",
+      "name": "Overview",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>The Crown sits in the Varrow Hills, a ring of seven granite tors around a sinkhole about 800 yards across and 300 feet deep to the first ledges.  Wet bog lies south, old forest north, and a broken royal road runs between them to the town.</p><table><thead><tr><th>Location</th><th>Terrain</th><th>From Hollin's Ford</th><th>Notes</th></tr></thead><tbody><tr><td>Rimcamp</td><td>Rocky rim</td><td>7 miles, about 3 hours</td><td>Tent camp at the head of the Rim Stair</td></tr><tr><td>The Crown (sinkhole)</td><td>Sheer walls, ledges, rubble</td><td>7 miles</td><td>Mist pools in it at dawn; ravens circle all day</td></tr><tr><td>Seven Tors</td><td>Granite hills, scree</td><td>6–9 miles</td><td>Gallow Tor and Wyrm Tor hold entrances</td></tr><tr><td>Marrowfen</td><td>Bog, reed beds, black pools</td><td>5 miles south</td><td>Half speed; Survival (Swampland) to find a dry route</td></tr><tr><td>Greywood</td><td>Old oak forest</td><td>4 miles north</td><td>The Barrow of Kings is 2 miles inside</td></tr><tr><td>Old King's Road</td><td>Broken paving</td><td>Runs through town to the rim</td><td>Only safe cart route; bandits use the culverts</td></tr></tbody></table>",
+        "format": 1
+      },
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    },
+    {
+      "_id": "xGySR3Ezc5Gt3wxR",
+      "_key": "!journal.pages!DtE22vyL1DY6fOWi.xGySR3Ezc5Gt3wxR",
+      "name": "Weather and Travel",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p><strong>Weather.</strong>  Roll 3d each morning (see the Weather roll table): 3–8 clear, 9–13 overcast and drizzle, 14–16 heavy rain, 17–18 fog off the fen that hides the rim until noon.  Rain makes the Rim Stair slick (-2 to DX rolls to avoid slipping).</p><p><strong>Travel.</strong>  Use the Basic Set hiking rules.  The road counts as good terrain, the tors and Greywood as average, and Marrowfen as very bad.</p>",
+        "format": 1
+      },
+      "sort": 200000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    },
+    {
+      "_id": "qAM5HCjrpgV0ZxCn",
+      "_key": "!journal.pages!DtE22vyL1DY6fOWi.qAM5HCjrpgV0ZxCn",
+      "name": "Hazards",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<ul><li><strong>The rim:</strong> Loose edges.  Anyone who runs or fights within 10 feet rolls DX or slips; a fall to the first ledge is about 60 feet.</li><li><strong>Sink-pits:</strong> Small collapses all over the hills.  Roll Per-2 to spot one before stepping in, or fall 1d×5 feet.</li><li><strong>Fen pools:</strong> Look solid, aren't.  Swimming rolls in armor, and the bog lurkers hunt here.</li><li><strong>The hum:</strong> Within a mile of the Crown, mages feel a low pressure behind the eyes.  Anyone with Magery gets a free Perception roll to sense that something below is awake.</li></ul>",
+        "format": 1
+      },
+      "sort": 300000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    }
+  ],
+  "folder": null,
+  "sort": 200000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

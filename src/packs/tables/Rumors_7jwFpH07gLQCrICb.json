@@ -1,0 +1,130 @@
+{
+  "_id": "7jwFpH07gLQCrICb",
+  "_key": "!tables!7jwFpH07gLQCrICb",
+  "name": "Rumors",
+  "description": "One per new player; more for a round of drinks and a Carousing roll.",
+  "img": "icons/svg/d20-grey.svg",
+  "formula": "3d6",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "dFv2ugPKdNszX2Y1",
+      "_key": "!tables.results!7jwFpH07gLQCrICb.dFv2ugPKdNszX2Y1",
+      "type": "text",
+      "name": "The temple bell rang on its own the night the city sank",
+      "description": "True.",
+      "text": "<strong>The temple bell rang on its own the night the city sank.</strong> True.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        3,
+        5
+      ],
+      "weight": 3,
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "86SfOZYoYcCFBwoe",
+      "_key": "!tables.results!7jwFpH07gLQCrICb.86SfOZYoYcCFBwoe",
+      "type": "text",
+      "name": "Brannoc Tull found a crown down there and sold it in secret",
+      "description": "False; he found a signet and kept it.",
+      "text": "<strong>Brannoc Tull found a crown down there and sold it in secret.</strong> False; he found a signet and kept it.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        6,
+        7
+      ],
+      "weight": 2,
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "24Lhe9JIQrbx2w5e",
+      "_key": "!tables.results!7jwFpH07gLQCrICb.24Lhe9JIQrbx2w5e",
+      "type": "text",
+      "name": "The silver mine on Gallow Tor still has a rich seam nobody finished",
+      "description": "True, past the hollow men.",
+      "text": "<strong>The silver mine on Gallow Tor still has a rich seam nobody finished.</strong> True, past the hollow men.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        8,
+        9
+      ],
+      "weight": 2,
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "znMRZHa498k7Z3dH",
+      "_key": "!tables.results!7jwFpH07gLQCrICb.znMRZHa498k7Z3dH",
+      "type": "text",
+      "name": "Sergeant Venn pays $50 for a hollow man's skull",
+      "description": "True.",
+      "text": "<strong>Sergeant Venn pays $50 for a hollow man's skull.</strong> True.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        10,
+        11
+      ],
+      "weight": 2,
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "lebksUti7jTIJA4T",
+      "_key": "!tables.results!7jwFpH07gLQCrICb.lebksUti7jTIJA4T",
+      "type": "text",
+      "name": "The ravens talk in dead men's voices",
+      "description": "True, but they repeat the living too.",
+      "text": "<strong>The ravens talk in dead men's voices.</strong> True, but they repeat the living too.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        12,
+        13
+      ],
+      "weight": 2,
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "lzMJWMUAcQQsYPQ5",
+      "_key": "!tables.results!7jwFpH07gLQCrICb.lzMJWMUAcQQsYPQ5",
+      "type": "text",
+      "name": "There's a back way in through the fen, if you can hold your breath",
+      "description": "True (Drowned Culvert).",
+      "text": "<strong>There's a back way in through the fen, if you can hold your breath.</strong> True (Drowned Culvert).",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        14,
+        15
+      ],
+      "weight": 2,
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "Pq29FpTEZ9RIdY3E",
+      "_key": "!tables.results!7jwFpH07gLQCrICb.Pq29FpTEZ9RIdY3E",
+      "type": "text",
+      "name": "King Aldric isn't dead; he's still down there, bargaining",
+      "description": "Partly true.",
+      "text": "<strong>King Aldric isn't dead; he's still down there, bargaining.</strong> Partly true.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        16,
+        18
+      ],
+      "weight": 3,
+      "drawn": false,
+      "flags": {}
+    }
+  ],
+  "folder": null,
+  "sort": 300000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

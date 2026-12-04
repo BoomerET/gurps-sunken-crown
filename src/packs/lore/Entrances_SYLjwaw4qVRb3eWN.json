@@ -1,0 +1,146 @@
+{
+  "_id": "SYLjwaw4qVRb3eWN",
+  "_key": "!journal!SYLjwaw4qVRb3eWN",
+  "name": "Entrances",
+  "pages": [
+    {
+      "_id": "HhrZd4KD7Yktlb57",
+      "_key": "!journal.pages!SYLjwaw4qVRb3eWN.HhrZd4KD7Yktlb57",
+      "name": "Overview",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>There are six ways in.  Two are known to everyone, two can be found by exploring, and two are secrets that open up later in the campaign.</p><table><thead><tr><th>Entrance</th><th>Location</th><th>Leads to</th><th>Getting in</th><th>Known?</th></tr></thead><tbody><tr><td>The Rim Stair</td><td>Sinkhole wall, from Rimcamp</td><td>Level 1, Gate of Seven</td><td>40-minute walk down a spiral stair; Lantern Company toll of $20 a head</td><td>Everyone</td></tr><tr><td>Drowned Culvert</td><td>Marrowfen, south wall of the Crown</td><td>Level 2, the cisterns</td><td>30 yards underwater: Swimming rolls, Breath Holding; bog lurker lair at the mouth</td><td>Rumored</td></tr><tr><td>Miner's Adit</td><td>Gallow Tor</td><td>Level 3, the silver workings</td><td>Timbered mine shaft, half collapsed; Per-2 to notice unstable supports</td><td>Old Pell knows it</td></tr><tr><td>Raven Chimney</td><td>Wyrm Tor summit</td><td>Level 3, the Hall of Ash</td><td>200-foot natural flue: Climbing at -2, bat swarm at dusk</td><td>Found by exploring</td></tr><tr><td>Barrow of Kings</td><td>Greywood</td><td>Level 5, the royal crypts</td><td>Sealed stone door; opens only from inside or with Aldric's signet</td><td>Secret</td></tr><tr><td>The Bell-Well</td><td>Temple courtyard, Hollin's Ford</td><td>The deepest levels</td><td>Capped well under a bronze bell; Mother Ashe holds the key</td><td>Secret</td></tr></tbody></table>",
+        "format": 1
+      },
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    },
+    {
+      "_id": "2LcbT1TJ4O27yy37",
+      "_key": "!journal.pages!SYLjwaw4qVRb3eWN.2LcbT1TJ4O27yy37",
+      "name": "The Rim Stair",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>Carved into the sinkhole wall, about 6 feet wide, with no rail.  Brannoc Tull's men take the toll at the top and keep a tally of who goes down and who comes back up.  This is the easy way in, and the Lantern Company knows everything that uses it.</p>",
+        "format": 1
+      },
+      "sort": 200000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    },
+    {
+      "_id": "nK42kSkaa3lf853J",
+      "_key": "!journal.pages!SYLjwaw4qVRb3eWN.nK42kSkaa3lf853J",
+      "name": "Drowned Culvert",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>The old city's storm drain, now flooded.  When the fen is low (in dry weeks, or on a 3d roll of 14+), the top foot of the culvert is clear and anyone can wade through.  Otherwise it's a dive in the dark.</p>",
+        "format": 1
+      },
+      "sort": 300000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    },
+    {
+      "_id": "JvQG2Lhuw9JiZgft",
+      "_key": "!journal.pages!SYLjwaw4qVRb3eWN.JvQG2Lhuw9JiZgft",
+      "name": "Miner's Adit",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>Silver miners broke into the dungeon here 20 years ago, and then the mine was abandoned in a hurry.  The dead miners are still in it, and some of them still move.</p>",
+        "format": 1
+      },
+      "sort": 400000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    },
+    {
+      "_id": "pUCXcht4xTlxryMQ",
+      "_key": "!journal.pages!SYLjwaw4qVRb3eWN.pUCXcht4xTlxryMQ",
+      "name": "Raven Chimney",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>A crack at the top of Wyrm Tor breathes warm air in winter.  It drops straight into a collapsed hall on Level 3.  Nobody uses it because of the climb and the bats, so whatever waits at the bottom hasn't been picked over.</p>",
+        "format": 1
+      },
+      "sort": 500000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    },
+    {
+      "_id": "59OO4MjCA21CyIxc",
+      "_key": "!journal.pages!SYLjwaw4qVRb3eWN.59OO4MjCA21CyIxc",
+      "name": "Barrow of Kings",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>Aldric Varrow's ancestors are buried here.  A tunnel from the crypts on Level 5 comes up behind its door, which is the only way to open it from outside without the signet.</p>",
+        "format": 1
+      },
+      "sort": 600000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    },
+    {
+      "_id": "6t4QqEiT4pM1ycee",
+      "_key": "!journal.pages!SYLjwaw4qVRb3eWN.6t4QqEiT4pM1ycee",
+      "name": "The Bell-Well",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>The temple was built over the well on purpose, to seal it.  The bell rings by itself when something comes up the shaft.  It hasn't rung in 90 years, and the plot starts in earnest the first time it does.</p>",
+        "format": 1
+      },
+      "sort": 700000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    }
+  ],
+  "folder": null,
+  "sort": 400000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

@@ -1,0 +1,82 @@
+{
+  "_id": "ZjdhuY9ZE29CJtUG",
+  "_key": "!tables!ZjdhuY9ZE29CJtUG",
+  "name": "Weather",
+  "description": "Roll each morning in the Varrow Hills.",
+  "img": "icons/svg/d20-grey.svg",
+  "formula": "3d6",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "BA1nAJaEtYFaBV69",
+      "_key": "!tables.results!ZjdhuY9ZE29CJtUG.BA1nAJaEtYFaBV69",
+      "type": "text",
+      "name": "Clear",
+      "description": "",
+      "text": "Clear",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        3,
+        8
+      ],
+      "weight": 6,
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "pVPuQeYGHSNMzFWe",
+      "_key": "!tables.results!ZjdhuY9ZE29CJtUG.pVPuQeYGHSNMzFWe",
+      "type": "text",
+      "name": "Overcast and drizzle",
+      "description": "",
+      "text": "Overcast and drizzle",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        9,
+        13
+      ],
+      "weight": 5,
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "JG2pwV0rOwnJp4VZ",
+      "_key": "!tables.results!ZjdhuY9ZE29CJtUG.JG2pwV0rOwnJp4VZ",
+      "type": "text",
+      "name": "Heavy rain",
+      "description": "The Rim Stair is slick: -2 to DX rolls to avoid slipping.",
+      "text": "<strong>Heavy rain.</strong> The Rim Stair is slick: -2 to DX rolls to avoid slipping.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        14,
+        16
+      ],
+      "weight": 3,
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "yp9MbiqbUURpBNPD",
+      "_key": "!tables.results!ZjdhuY9ZE29CJtUG.yp9MbiqbUURpBNPD",
+      "type": "text",
+      "name": "Fen fog",
+      "description": "Fog hides the rim until noon.",
+      "text": "<strong>Fen fog.</strong> Fog hides the rim until noon.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        17,
+        18
+      ],
+      "weight": 2,
+      "drawn": false,
+      "flags": {}
+    }
+  ],
+  "folder": null,
+  "sort": 200000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

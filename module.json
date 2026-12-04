@@ -1,0 +1,110 @@
+{
+  "id": "gurps-sunken-crown",
+  "title": "The Sunken Crown (for GURPS)",
+  "description": "A homebrew megadungeon for the GURPS 4th Edition Game Aid.  Unofficial; not affiliated with Steve Jackson Games.",
+  "version": "0.1.0",
+  "authors": [
+    {
+      "name": "David Berkompas"
+    }
+  ],
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14"
+  },
+  "relationships": {
+    "systems": [
+      {
+        "id": "gurps",
+        "type": "system",
+        "compatibility": {
+          "minimum": "0.18.27"
+        }
+      }
+    ]
+  },
+  "packs": [
+    {
+      "name": "lore",
+      "label": "Sunken Crown: Lore & Locations",
+      "path": "packs/lore",
+      "type": "JournalEntry",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "bestiary",
+      "label": "Sunken Crown: Bestiary & NPCs",
+      "path": "packs/bestiary",
+      "type": "Actor",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      },
+      "system": "gurps"
+    },
+    {
+      "name": "tables",
+      "label": "Sunken Crown: Tables",
+      "path": "packs/tables",
+      "type": "RollTable",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "maps",
+      "label": "Sunken Crown: Maps",
+      "path": "packs/maps",
+      "type": "Scene",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "treasure",
+      "label": "Sunken Crown: Treasure",
+      "path": "packs/treasure",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      },
+      "system": "gurps"
+    },
+    {
+      "name": "adventure",
+      "label": "The Sunken Crown",
+      "path": "packs/adventure",
+      "type": "Adventure",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      }
+    }
+  ],
+  "packFolders": [
+    {
+      "name": "The Sunken Crown",
+      "sorting": "m",
+      "color": "#3b2f2f",
+      "packs": [
+        "lore",
+        "bestiary",
+        "tables",
+        "maps",
+        "treasure",
+        "adventure"
+      ]
+    }
+  ],
+  "url": "https://github.com/BoomerET/gurps-sunken-crown",
+  "manifest": "https://github.com/BoomerET/gurps-sunken-crown/releases/latest/download/module.json",
+  "download": "https://github.com/BoomerET/gurps-sunken-crown/releases/download/v0.1.0/module.zip",
+  "license": "LICENSE",
+  "readme": "README.md"
+}
