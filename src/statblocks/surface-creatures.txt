@@ -3,6 +3,10 @@ Paste ONE block at a time (from the name line through its Notes line) into
 the Mook Generator's "Import Stat block" box.  After importing, set Title and
 Description by hand, then Test Mook and Create Mook.
 Plain ASCII only: the importer strips other characters.
+Importer quirks (GURPS Game Aid 0.18.27):
+- Write SM as 'SM: 1', not 'SM: +1'; a leading plus sign is dropped to 0.
+- Never put a minus followed by a digit (like -2) in Notes: the importer reads it as a skill.
+- Each attack line gets one damage; split 'cut or imp' into two lines.
 
 ==============================================================================
 Grey Wolf
@@ -41,7 +45,7 @@ Black Bear
 ST: 16 HP: 20 Speed: 5.50
 DX: 10 Will: 11 Move: 7
 IQ: 4 Per: 12
-HT: 12 FP: 12 SM: +1
+HT: 12 FP: 12 SM: 1
 Dodge: 8 Parry: 0 DR: 2
 Damage: 1d+1/2d+2
 Bite (12): 1d+1 cutting. Reach C.
@@ -58,7 +62,7 @@ Stoneback
 ST: 18 HP: 22 Speed: 5.50
 DX: 9 Will: 10 Move: 4
 IQ: 2 Per: 10
-HT: 13 FP: 13 SM: +1
+HT: 13 FP: 13 SM: 1
 Dodge: 8 Parry: 0 DR: 5
 Damage: 1d+2/3d
 Bite (11): 1d+2 cutting. Reach C.
@@ -75,7 +79,7 @@ Bog Lurker
 ST: 15 HP: 15 Speed: 6.00
 DX: 11 Will: 10 Move: 2
 IQ: 2 Per: 11
-HT: 13 FP: 13 SM: +1
+HT: 13 FP: 13 SM: 1
 Dodge: 9 Parry: 0 DR: 1
 Damage: 1d+1/2d+1
 Bite (13): 1d+1 cutting. Reach C.
@@ -113,7 +117,7 @@ Damage: 1d-6/1d-5
 Bites (12): 1d-3 cutting. Reach C.
 Traits: Flight; Night Vision 5; Swarm.
 Skills: Brawling-12.
-Notes: Everyone in the swarm's area takes the bite damage each turn and has -2 to all rolls while inside it.  Breaks up after taking 10 HP.  They pour out of the Raven Chimney every dusk.
+Notes: Everyone in the swarm's area takes the bite damage each turn and suffers a penalty of 2 on all rolls while inside it.  Breaks up after taking 10 HP.  They pour out of the Raven Chimney every dusk.
 
 Title: Swarm
 Description: A shrieking cloud of bats boiling up out of the rocks at dusk.
@@ -142,7 +146,8 @@ IQ: 10 Per: 10
 HT: 11 FP: 11 SM: 0
 Dodge: 8 Parry: 9 Block: 9 DR: 2
 Damage: 1d-1/1d+1
-Shortsword (13): 1d+1 cutting or 1d impaling. Reach 1.
+Shortsword (13): 1d+1 cutting. Reach 1.
+Shortsword Thrust (13): 1d impaling. Reach 1.
 Shield Bash (12): 1d-1 crushing. Reach 1.
 Short Bow (12): 1d-1 impaling. Ranged, with Acc 1, 1/2D 110, Max 165, Bulk -6.
 Traits: Greed.
