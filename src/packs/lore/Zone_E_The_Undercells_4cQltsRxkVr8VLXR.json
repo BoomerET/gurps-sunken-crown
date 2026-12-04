@@ -1,0 +1,127 @@
+{
+  "_id": "4cQltsRxkVr8VLXR",
+  "_key": "!journal!4cQltsRxkVr8VLXR",
+  "name": "Zone E: The Undercells",
+  "pages": [
+    {
+      "_id": "uvnyQuu4SjsIva9n",
+      "_key": "!journal.pages!4cQltsRxkVr8VLXR.uvnyQuu4SjsIva9n",
+      "name": "Overview",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>The citadel's prison, reached through the sealed Morrow door or the @UUID[Compendium.gurps-sunken-crown.bestiary.Actor.d5wXjW2TJcENYu2K]{Tallowmen}'s crawlway.  @UUID[Compendium.gurps-sunken-crown.bestiary.Actor.bQ7qsBUBazTyNcaT]{The Gaoler} still runs it, and the only key to the Long Stair hangs on its ring.</p>",
+        "format": 1
+      },
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    },
+    {
+      "_id": "CD2s7rxAwL0jPZLS",
+      "_key": "!journal.pages!4cQltsRxkVr8VLXR.CD2s7rxAwL0jPZLS",
+      "name": "21. Gaol Stair",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>From the Morrow door, a stair drops 20 feet to an iron-barred gate.  The gate is locked (Lockpicking, or @UUID[Compendium.gurps-sunken-crown.bestiary.Actor.bQ7qsBUBazTyNcaT]{the Gaoler}'s ring), and it squeals loudly when opened.  If it's opened without oil on the hinges, the Gaoler hears it.</p>",
+        "format": 1
+      },
+      "sort": 200000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    },
+    {
+      "_id": "ZJPk63wly8mBbq7Y",
+      "_key": "!journal.pages!4cQltsRxkVr8VLXR.ZJPk63wly8mBbq7Y",
+      "name": "22. The Cells",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>Twelve cells along a curving passage, most holding nothing but bones and rusted manacles.  The crawlway from the Larders comes out behind a loose stone in cell 9.  Cell 4 holds a living prisoner: <strong>Tamsin Reed</strong>, a Lantern Company scout who found the latrine shaft on her own, explored part of Level 2, and was caught by @UUID[Compendium.gurps-sunken-crown.bestiary.Actor.bQ7qsBUBazTyNcaT]{the Gaoler} three days ago when she climbed back up the Long Stair.  Nobody else in the Company knows about the shaft yet.  She's starving and wants out, and she'll tell her rescuers everything the Company knows, and Brannoc Tull pays $100 for her safe return.</p>",
+        "format": 1
+      },
+      "sort": 300000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    },
+    {
+      "_id": "TZhq0D2Ir82jw1nq",
+      "_key": "!journal.pages!4cQltsRxkVr8VLXR.TZhq0D2Ir82jw1nq",
+      "name": "23. Gaoler's Room",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>A table covered in tally marks, a rack of manacles, a cold brazier and a strongbox holding $250 and a silver chain worth $150.  @UUID[Compendium.gurps-sunken-crown.bestiary.Actor.bQ7qsBUBazTyNcaT]{The Gaoler} sits here counting its keys unless it's out patrolling (check @UUID[Compendium.gurps-sunken-crown.tables.RollTable.HusX0vlan9nz9M1P]{Level 1 Wandering Monsters}).  A swarm of @UUID[Compendium.gurps-sunken-crown.bestiary.Actor.RoBf9wT7cy72ze09]{sinkhole rats} follows it everywhere.</p>",
+        "format": 1
+      },
+      "sort": 400000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    },
+    {
+      "_id": "kCavp9kdhEHTSDFc",
+      "_key": "!journal.pages!4cQltsRxkVr8VLXR.kCavp9kdhEHTSDFc",
+      "name": "24. Question Room",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>Chains, a cage and a rusted rack.  The door has no handle on the inside, and anyone who goes in without wedging it open gets shut in.  @UUID[Compendium.gurps-sunken-crown.bestiary.Actor.bQ7qsBUBazTyNcaT]{The Gaoler} hears the latch, and it arrives in 1d minutes.  The floor drain is too small for anything bigger than a rat.</p>",
+        "format": 1
+      },
+      "sort": 500000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    },
+    {
+      "_id": "cjHTLkwoWV15rCbr",
+      "_key": "!journal.pages!4cQltsRxkVr8VLXR.cjHTLkwoWV15rCbr",
+      "name": "25. The Long Stair",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>An iron-banded door, locked with the largest key on @UUID[Compendium.gurps-sunken-crown.bestiary.Actor.bQ7qsBUBazTyNcaT]{the Gaoler}'s ring (Lockpicking at a penalty of 5 without it).  Behind it, a stair spirals 200 feet down to Level 2.  This is the only stair between the two levels.  The latrine shaft (@UUID[Compendium.gurps-sunken-crown.lore.JournalEntry.lWPLFDGaU3o6tymf.JournalEntryPage.QX9A8fa7SBqKFprR]{area 10}) is the only other way down, and it's not one the Company would ever use for hauling loot.</p>",
+        "format": 1
+      },
+      "sort": 600000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    }
+  ],
+  "folder": "7RA9BUfDg8BW0peS",
+  "sort": 600000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

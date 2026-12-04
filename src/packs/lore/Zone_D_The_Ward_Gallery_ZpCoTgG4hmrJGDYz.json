@@ -1,0 +1,108 @@
+{
+  "_id": "ZpCoTgG4hmrJGDYz",
+  "_key": "!journal!ZpCoTgG4hmrJGDYz",
+  "name": "Zone D: The Ward Gallery",
+  "pages": [
+    {
+      "_id": "4sPSd2udz1TQq0MF",
+      "_key": "!journal.pages!ZpCoTgG4hmrJGDYz.4sPSd2udz1TQq0MF",
+      "name": "Overview",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>Behind the Harrow door.  King Aldric's wardens kept their posts here, and their armor still keeps them.</p>",
+        "format": 1
+      },
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    },
+    {
+      "_id": "zw3Mb1u6PypvqY7U",
+      "_key": "!journal.pages!ZpCoTgG4hmrJGDYz.zw3Mb1u6PypvqY7U",
+      "name": "17. Ward Gallery",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>A long hall with seven alcoves.  Three hold active @UUID[Compendium.gurps-sunken-crown.bestiary.Actor.z75OgFki5l5cSkRL]{Gate Wardens}, one holds a smashed suit, and two are empty (one of those suits stands in the Armory, and nobody knows where the other went).  Halfway down the hall, a strip of bronze is set into the floor: <strong>the ward line</strong>.  Anyone who crosses it without a ward token is attacked by every active Warden.  The Wardens never follow anyone past the Harrow door.</p>",
+        "format": 1
+      },
+      "sort": 200000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    },
+    {
+      "_id": "7V0UUKpXJeHoqoEF",
+      "_key": "!journal.pages!ZpCoTgG4hmrJGDYz.7V0UUKpXJeHoqoEF",
+      "name": "18. Warden's Vestry",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>Past the ward line.  Moth-eaten wardens' robes hang on pegs, and a rack holds <strong>3 bronze ward tokens</strong> on hooks made for 7.  A ledger lists the tokens issued to wardens on the day of the fall.  Four of them were never returned, including the one issued to Warden-Captain Ivo Dorran.</p>",
+        "format": 1
+      },
+      "sort": 300000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    },
+    {
+      "_id": "ZBBIwpfMtCKJQzwk",
+      "_key": "!journal.pages!ZpCoTgG4hmrJGDYz.ZBBIwpfMtCKJQzwk",
+      "name": "19. Tilted Hall",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>This hall cracked during the collapse, and its floor slopes steeply toward a pit at its low end.  Crossing it takes a DX roll for every 10 feet, and anyone who fails slides into the pit (10 feet deep, 1d crushing).  A rope rigged across the hall removes the need for the rolls.  The Map Room door is on the far side.</p>",
+        "format": 1
+      },
+      "sort": 400000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    },
+    {
+      "_id": "YkyD6miq33jLv4Pa",
+      "_key": "!journal.pages!ZpCoTgG4hmrJGDYz.YkyD6miq33jLv4Pa",
+      "name": "20. Map Room",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>Also reachable through the sealed Ashen door.  In the middle stands a bronze and stone model of the citadel as it looked before the fall, showing Level 1 and the city districts that became Levels 2 and 3.  Studying it for an hour gives a rough map of both, along with the location of the stairs between them.  It's far too heavy to move, and broken up for scrap it's worth $2,000.</p>",
+        "format": 1
+      },
+      "sort": 500000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    }
+  ],
+  "folder": "7RA9BUfDg8BW0peS",
+  "sort": 500000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

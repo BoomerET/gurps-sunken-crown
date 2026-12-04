@@ -1,0 +1,127 @@
+{
+  "_id": "oXBC4hn8NDX6seKg",
+  "_key": "!journal!oXBC4hn8NDX6seKg",
+  "name": "Level 1: The Gate of Seven",
+  "pages": [
+    {
+      "_id": "yDomipwC3Nzc6Y6g",
+      "_key": "!journal.pages!oXBC4hn8NDX6seKg.yDomipwC3Nzc6Y6g",
+      "name": "Concept and Factions",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>Level 1 is the citadel's old gatehouse, barracks and servants' halls, which rode the collapse down mostly intact and now sit tilted about 10 degrees toward the sinkhole.  Three groups hold it in an uneasy standoff, and the way down to Level 2 is guarded by something none of them can beat.</p><p><strong>The tilt.</strong>  Every floor on this level slopes gently south.  Dropped coins roll, spilled water runs toward the Gatehall, and a round object set down anywhere ends up against a south wall.  Running on wet stone calls for a DX roll to keep your feet.</p><p><strong>The Seven.</strong>  The Gatehall's north wall holds seven bronze doors, each cast with the name of one of the seven tors.  They were ward-gates: King Aldric's wardens could pass, and nobody else.  Three now stand open, two are jammed shut by the collapse, and two are still sealed by wards that open only to someone carrying a bronze ward token (see @UUID[Compendium.gurps-sunken-crown.lore.JournalEntry.QoLA6iXdghGdttj7.JournalEntryPage.uhnY31PNbVUtFkPX]{area 2}).</p><table><thead><tr><th>Faction</th><th>Where</th><th>Numbers</th><th>What they want</th><th>How they treat delvers</th></tr></thead><tbody><tr><td>Lantern Company forward post</td><td>Toll Post in the Gatehall (@UUID[Compendium.gurps-sunken-crown.lore.JournalEntry.QoLA6iXdghGdttj7.JournalEntryPage.U5dzGevYhnTBu4me]{area 3})</td><td>6 sellswords and a quartermaster, Hesk Marrow</td><td>To reach Level 2 first and keep everyone else out</td><td>Charge a second toll to go past the Gatehall; will hire delvers as scouts</td></tr><tr><td>@UUID[Compendium.gurps-sunken-crown.bestiary.Actor.d5wXjW2TJcENYu2K]{The Tallowmen}</td><td>Tallow Halls (areas 11–16)</td><td>About 30, with 8 who fight</td><td>To be left alone, and to keep anyone from opening the Capped Shaft</td><td>Wary but willing to trade; deeply hostile to the Lantern Company, who killed three of them</td></tr><tr><td>@UUID[Compendium.gurps-sunken-crown.bestiary.Actor.z75OgFki5l5cSkRL]{The Gate Wardens}</td><td>Ward Gallery and the sealed doors</td><td>7 animated suits of armor, 4 still active</td><td>Nothing: they stop anyone without a ward token from passing</td><td>Attack anyone who crosses a ward line without a token; ignore everyone else</td></tr><tr><td>@UUID[Compendium.gurps-sunken-crown.bestiary.Actor.bQ7qsBUBazTyNcaT]{The Gaoler}</td><td>The Undercells (areas 21–25)</td><td>1 undead jailer and its vermin</td><td>To keep the Long Stair locked</td><td>Hunts anyone in the Undercells; sometimes walks the upper halls at night</td></tr></tbody></table><p><strong>The tension.</strong>  The Lantern Company wants the Long Stair but can't get past the Wardens or the Gaoler.  The Tallowmen know a crawlway into the Undercells, and they'll never tell the Company.  The players can side with either one, play them against each other, or skip the level entirely by dropping down the latrine shaft in the Barracks (@UUID[Compendium.gurps-sunken-crown.lore.JournalEntry.lWPLFDGaU3o6tymf.JournalEntryPage.QX9A8fa7SBqKFprR]{area 10}).</p>",
+        "format": 1
+      },
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    },
+    {
+      "_id": "uu6e2HnoHWKHpRSC",
+      "_key": "!journal.pages!oXBC4hn8NDX6seKg.uu6e2HnoHWKHpRSC",
+      "name": "Layout",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>Three bronze doors open from the Gatehall into the Barracks, Tallow Halls and Ward Gallery.  The Undercells can be reached through the sealed Morrow door (with a ward token) or the Tallowmen's crawlway from the Larders (@UUID[Compendium.gurps-sunken-crown.lore.JournalEntry.nzBELmjnM6ughHdx.JournalEntryPage.ZBM0EmBBKA6WUm1h]{area 12}).  The jammed Wyrm door is a slow shortcut into the Armory (@UUID[Compendium.gurps-sunken-crown.lore.JournalEntry.lWPLFDGaU3o6tymf.JournalEntryPage.tZ35pC7eL5ei4xFD]{area 8}), and the sealed Ashen door leads into the Map Room (@UUID[Compendium.gurps-sunken-crown.lore.JournalEntry.ZpCoTgG4hmrJGDYz.JournalEntryPage.YkyD6miq33jLv4Pa]{area 20}).</p><table><thead><tr><th>Zone</th><th>Areas</th><th>Who's there</th><th>Reached by</th></tr></thead><tbody><tr><td>A: The Gatehall</td><td>1–5</td><td>Lantern Company</td><td>The Rim Stair from the surface</td></tr><tr><td>B: The Barracks</td><td>6–10</td><td>Rats, a dormant Warden</td><td>Gallow door (open); Wyrm door (jammed)</td></tr><tr><td>C: The Tallow Halls</td><td>11–16</td><td>Tallowmen</td><td>Crane door (open)</td></tr><tr><td>D: The Ward Gallery</td><td>17–20</td><td>Gate Wardens</td><td>Harrow door (open); Ashen door (sealed) to the Map Room</td></tr><tr><td>E: The Undercells</td><td>21–25</td><td>The Gaoler</td><td>Morrow door (sealed); the crawlway from @UUID[Compendium.gurps-sunken-crown.lore.JournalEntry.nzBELmjnM6ughHdx.JournalEntryPage.ZBM0EmBBKA6WUm1h]{area 12}</td></tr></tbody></table><p><strong>Ways down to Level 2:</strong> the Long Stair (@UUID[Compendium.gurps-sunken-crown.lore.JournalEntry.4cQltsRxkVr8VLXR.JournalEntryPage.cjHTLkwoWV15rCbr]{area 25}), which needs the Gaoler's key, and the latrine shaft (@UUID[Compendium.gurps-sunken-crown.lore.JournalEntry.lWPLFDGaU3o6tymf.JournalEntryPage.QX9A8fa7SBqKFprR]{area 10}).</p>",
+        "format": 1
+      },
+      "sort": 200000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    },
+    {
+      "_id": "DJpe1OHazErfwC3Y",
+      "_key": "!journal.pages!oXBC4hn8NDX6seKg.DJpe1OHazErfwC3Y",
+      "name": "Wandering Monsters",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>Check every 30 minutes of game time: roll 3d, and something turns up on 6 or less (8 or less right after a loud fight, or anywhere in the Undercells).  Don't roll in the Gatehall while the Lantern Company holds it.  Then roll on @UUID[Compendium.gurps-sunken-crown.tables.RollTable.HusX0vlan9nz9M1P]{Level 1 Wandering Monsters}.</p>",
+        "format": 1
+      },
+      "sort": 300000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    },
+    {
+      "_id": "7O5RfLBomBu6GVul",
+      "_key": "!journal.pages!oXBC4hn8NDX6seKg.7O5RfLBomBu6GVul",
+      "name": "Named NPCs",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>The named characters borrow existing stat blocks, with a few changes.  Duplicate the base creature, rename it, and adjust the sheet.</p><table><thead><tr><th>NPC</th><th>Base stat block</th><th>Changes</th></tr></thead><tbody><tr><td>Hesk Marrow, Lantern Company quartermaster (@UUID[Compendium.gurps-sunken-crown.lore.JournalEntry.QoLA6iXdghGdttj7.JournalEntryPage.U5dzGevYhnTBu4me]{area 3})</td><td>@UUID[Compendium.gurps-sunken-crown.bestiary.Actor.bSDSmRrJkePjU1W7]{Culvert Bandit}</td><td>IQ 12, Per 12; add Merchant-14 and Intimidation-12; drop the Short Bow</td></tr><tr><td>Sallow, Tallowmen speaker (@UUID[Compendium.gurps-sunken-crown.lore.JournalEntry.nzBELmjnM6ughHdx.JournalEntryPage.2imal5fnTsSm3Ysn]{area 11})</td><td>@UUID[Compendium.gurps-sunken-crown.bestiary.Actor.d5wXjW2TJcENYu2K]{Tallowman}</td><td>IQ 11; add Diplomacy-12</td></tr><tr><td>Old Wick, Tallowmen elder (@UUID[Compendium.gurps-sunken-crown.lore.JournalEntry.nzBELmjnM6ughHdx.JournalEntryPage.KeFcgDydkxFIiJjN]{area 15})</td><td>@UUID[Compendium.gurps-sunken-crown.bestiary.Actor.d5wXjW2TJcENYu2K]{Tallowman}</td><td>ST 7, HT 9, HP 7, IQ 13, Will 14; add Blindness; remove the attacks; add History-14 and Religious Ritual-13</td></tr><tr><td>Tamsin Reed, captured scout (@UUID[Compendium.gurps-sunken-crown.lore.JournalEntry.4cQltsRxkVr8VLXR.JournalEntryPage.ZJPk63wly8mBbq7Y]{area 22})</td><td>@UUID[Compendium.gurps-sunken-crown.bestiary.Actor.bSDSmRrJkePjU1W7]{Culvert Bandit}</td><td>Starts at 4 HP and 3 FP from hunger; no weapons or armor (DR 0); add Climbing-13 and Cartography-12</td></tr></tbody></table>",
+        "format": 1
+      },
+      "sort": 400000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    },
+    {
+      "_id": "ehlnHsjEhxH5JwdU",
+      "_key": "!journal.pages!oXBC4hn8NDX6seKg.ehlnHsjEhxH5JwdU",
+      "name": "Treasure",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>Level 1's best rewards are information and access, not coin: the ward tokens, the crawlway, the Map Room and the Gaoler's keys open up the rest of the dungeon.</p><table><thead><tr><th>Find</th><th>Where</th><th>Worth</th></tr></thead><tbody><tr><td>Bronze ward tokens (3)</td><td>Warden's Vestry, @UUID[Compendium.gurps-sunken-crown.lore.JournalEntry.ZpCoTgG4hmrJGDYz.JournalEntryPage.7V0UUKpXJeHoqoEF]{area 18}</td><td>Pass the Wardens and open the sealed doors; Hesk Marrow would pay $300 each</td></tr><tr><td>The Gaoler's key ring</td><td>The Gaoler, @UUID[Compendium.gurps-sunken-crown.lore.JournalEntry.4cQltsRxkVr8VLXR.JournalEntryPage.TZhq0D2Ir82jw1nq]{area 23}</td><td>Opens the Long Stair and every cell; destroying the Gaoler for good means carrying it out</td></tr><tr><td>Strongbox coin and silver chain</td><td>Gaoler's Room, @UUID[Compendium.gurps-sunken-crown.lore.JournalEntry.4cQltsRxkVr8VLXR.JournalEntryPage.TZhq0D2Ir82jw1nq]{area 23}</td><td>$250 plus a $150 chain</td></tr><tr><td>Old Varrow coin</td><td>Sergeants' Quarters, @UUID[Compendium.gurps-sunken-crown.lore.JournalEntry.lWPLFDGaU3o6tymf.JournalEntryPage.RMTpGXodGCnFLZzi]{area 9}</td><td>$400</td></tr><tr><td>Sergeant Corvane's journal</td><td>Sergeants' Quarters, @UUID[Compendium.gurps-sunken-crown.lore.JournalEntry.lWPLFDGaU3o6tymf.JournalEntryPage.RMTpGXodGCnFLZzi]{area 9}</td><td>Points to the tokens and the key ring</td></tr><tr><td>Map Room model</td><td>Map Room, @UUID[Compendium.gurps-sunken-crown.lore.JournalEntry.ZpCoTgG4hmrJGDYz.JournalEntryPage.YkyD6miq33jLv4Pa]{area 20}</td><td>A rough map of Levels 2 and 3; $2,000 as scrap</td></tr><tr><td>Lantern Company stores</td><td>Guardroom, @UUID[Compendium.gurps-sunken-crown.lore.JournalEntry.QoLA6iXdghGdttj7.JournalEntryPage.IyezrlfCHZ4bdPxf]{area 4}</td><td>Oil, rope, 2 healing draughts, $60 (stealing them starts a feud)</td></tr><tr><td>Pewter tankards</td><td>Mess Hall, @UUID[Compendium.gurps-sunken-crown.lore.JournalEntry.lWPLFDGaU3o6tymf.JournalEntryPage.VimeAB3kfdkcz0FE]{area 6}</td><td>$30</td></tr><tr><td>Tallow candles</td><td>Candle-works, @UUID[Compendium.gurps-sunken-crown.lore.JournalEntry.nzBELmjnM6ughHdx.JournalEntryPage.54e3zxxlb08h2FPs]{area 13}</td><td>Traded, not looted; each burns 8 hours</td></tr></tbody></table>",
+        "format": 1
+      },
+      "sort": 500000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    },
+    {
+      "_id": "yTU8gKUGnVyz5P2j",
+      "_key": "!journal.pages!oXBC4hn8NDX6seKg.yTU8gKUGnVyz5P2j",
+      "name": "Hooks",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<ul><li>Brannoc Tull pays $100 for Tamsin Reed's safe return from the Undercells (@UUID[Compendium.gurps-sunken-crown.lore.JournalEntry.4cQltsRxkVr8VLXR.JournalEntryPage.ZJPk63wly8mBbq7Y]{area 22}).</li><li>Old Wick wants the three Tallowmen bodies taken down from outside the Toll Post, which puts the party at odds with the Company.</li><li>Hesk Marrow wants ward tokens and will pay well, but the Company holding them would lock everyone else out of Level 2.</li></ul><p><strong>Seed for Level 2: the seventh Warden.</strong>  On the day of the fall, Warden-Captain Ivo Dorran fled down the Long Stair with one of the four missing ward tokens, and his Gate Warden followed him.  Dorran died partway down, on Level 2, and the Warden still stands over his body, attacking anything that comes close.  Beating it earns his ward token and his journal, which hints at where the other three tokens went.</p>",
+        "format": 1
+      },
+      "sort": 600000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    }
+  ],
+  "folder": "7RA9BUfDg8BW0peS",
+  "sort": 100000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

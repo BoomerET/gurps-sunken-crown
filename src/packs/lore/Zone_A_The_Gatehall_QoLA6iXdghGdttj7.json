@@ -1,0 +1,127 @@
+{
+  "_id": "QoLA6iXdghGdttj7",
+  "_key": "!journal!QoLA6iXdghGdttj7",
+  "name": "Zone A: The Gatehall",
+  "pages": [
+    {
+      "_id": "tVl7FMY5uz0E07T7",
+      "_key": "!journal.pages!QoLA6iXdghGdttj7.tVl7FMY5uz0E07T7",
+      "name": "Overview",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>The Rim Stair ends here, so every party starts in this zone.  The Lantern Company runs it.</p>",
+        "format": 1
+      },
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    },
+    {
+      "_id": "BVNj5x25dNtjvXf0",
+      "_key": "!journal.pages!QoLA6iXdghGdttj7.BVNj5x25dNtjvXf0",
+      "name": "1. Rim Landing",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>The stair ends on a broad stone ledge 300 feet down the sinkhole wall, slick with mist.  A Lantern Company watchman sits by a brazier and calls out to the Toll Post when anyone arrives.  A rope and pulley here hauls supplies up and down the stair.</p>",
+        "format": 1
+      },
+      "sort": 200000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    },
+    {
+      "_id": "uhnY31PNbVUtFkPX",
+      "_key": "!journal.pages!QoLA6iXdghGdttj7.uhnY31PNbVUtFkPX",
+      "name": "2. The Gate of Seven",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>A hall 80 feet wide and 40 deep, its floor sloping toward the landing.  A runnel of seep water crosses the floor and drains out over the ledge.  Seven bronze doors line the north wall, each cast with a tor's name:</p><table><thead><tr><th>Door</th><th>State</th><th>Leads to</th></tr></thead><tbody><tr><td>Gallow</td><td>Open</td><td>The Barracks (@UUID[Compendium.gurps-sunken-crown.lore.JournalEntry.lWPLFDGaU3o6tymf.JournalEntryPage.VimeAB3kfdkcz0FE]{area 6})</td></tr><tr><td>Crane</td><td>Open</td><td>The Tallow Halls (@UUID[Compendium.gurps-sunken-crown.lore.JournalEntry.nzBELmjnM6ughHdx.JournalEntryPage.2imal5fnTsSm3Ysn]{area 11})</td></tr><tr><td>Harrow</td><td>Open</td><td>The Ward Gallery (@UUID[Compendium.gurps-sunken-crown.lore.JournalEntry.ZpCoTgG4hmrJGDYz.JournalEntryPage.zw3Mb1u6PypvqY7U]{area 17})</td></tr><tr><td>Wyrm</td><td>Jammed by rubble</td><td>The Armory (@UUID[Compendium.gurps-sunken-crown.lore.JournalEntry.lWPLFDGaU3o6tymf.JournalEntryPage.tZ35pC7eL5ei4xFD]{area 8}); clearing it takes 4 hours of digging</td></tr><tr><td>Thane</td><td>Jammed solid</td><td>Nothing; the passage behind it collapsed completely</td></tr><tr><td>Morrow</td><td>Sealed by a ward</td><td>The Undercells (@UUID[Compendium.gurps-sunken-crown.lore.JournalEntry.4cQltsRxkVr8VLXR.JournalEntryPage.CD2s7rxAwL0jPZLS]{area 21})</td></tr><tr><td>Ashen</td><td>Sealed by a ward</td><td>The Map Room (@UUID[Compendium.gurps-sunken-crown.lore.JournalEntry.ZpCoTgG4hmrJGDYz.JournalEntryPage.YkyD6miq33jLv4Pa]{area 20})</td></tr></tbody></table><p>A sealed door doesn't budge for anything but a ward token, and its bronze carries a faint warmth that anyone with Magery can feel.  Anyone who forces one (ST roll at a penalty of 10, or magic) wakes the @UUID[Compendium.gurps-sunken-crown.bestiary.Actor.z75OgFki5l5cSkRL]{Gate Wardens} in @UUID[Compendium.gurps-sunken-crown.lore.JournalEntry.ZpCoTgG4hmrJGDYz.JournalEntryPage.zw3Mb1u6PypvqY7U]{area 17}.</p>",
+        "format": 1
+      },
+      "sort": 300000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    },
+    {
+      "_id": "U5dzGevYhnTBu4me",
+      "_key": "!journal.pages!QoLA6iXdghGdttj7.U5dzGevYhnTBu4me",
+      "name": "3. Toll Post",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>The old porter's lodge, now the Lantern Company's forward camp: six sellswords (use the @UUID[Compendium.gurps-sunken-crown.bestiary.Actor.bSDSmRrJkePjU1W7]{Culvert Bandit stats}), bedrolls, and a stack of crates.  The quartermaster, <strong>Hesk Marrow</strong>, charges $10 a head to go past the Gatehall and sells rope, oil and food at 3× list.  He pays well for news about the sealed doors or the @UUID[Compendium.gurps-sunken-crown.bestiary.Actor.d5wXjW2TJcENYu2K]{Tallowmen}, and he'll hire delvers as scouts for $20 a day.</p>",
+        "format": 1
+      },
+      "sort": 400000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    },
+    {
+      "_id": "IyezrlfCHZ4bdPxf",
+      "_key": "!journal.pages!QoLA6iXdghGdttj7.IyezrlfCHZ4bdPxf",
+      "name": "4. Guardroom",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>Arrow slits look out over the Gate of Seven.  The Company stores its spare gear here in a locked chest (Lockpicking): 4 flasks of oil, 100 feet of rope, 2 healing draughts and $60.</p>",
+        "format": 1
+      },
+      "sort": 500000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    },
+    {
+      "_id": "7D9PrxdKMsm0tl32",
+      "_key": "!journal.pages!QoLA6iXdghGdttj7.7D9PrxdKMsm0tl32",
+      "name": "5. Collapsed Barbican",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>A slope of fallen masonry, open to the sinkhole on one side.  A swarm of @UUID[Compendium.gurps-sunken-crown.bestiary.Actor.RoBf9wT7cy72ze09]{sinkhole rats} nests in the gaps.  Half-buried under the rubble is a dead delver with a torn map of areas 1–9, and a note reading \"Tallow folk know a way under.\"</p>",
+        "format": 1
+      },
+      "sort": 600000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    }
+  ],
+  "folder": "7RA9BUfDg8BW0peS",
+  "sort": 200000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

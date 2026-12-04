@@ -1,0 +1,127 @@
+{
+  "_id": "lWPLFDGaU3o6tymf",
+  "_key": "!journal!lWPLFDGaU3o6tymf",
+  "name": "Zone B: The Barracks",
+  "pages": [
+    {
+      "_id": "WRgiaWZ5JfXSS9vk",
+      "_key": "!journal.pages!lWPLFDGaU3o6tymf.WRgiaWZ5JfXSS9vk",
+      "name": "Overview",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>Behind the Gallow door.  The garrison quarters, mostly picked over by the Lantern Company, but not entirely.</p>",
+        "format": 1
+      },
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    },
+    {
+      "_id": "VimeAB3kfdkcz0FE",
+      "_key": "!journal.pages!lWPLFDGaU3o6tymf.VimeAB3kfdkcz0FE",
+      "name": "6. Mess Hall",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>Long oak tables have slid down the slope and piled against the south wall in a jumble.  Rats move in the heap.  A Search roll finds a pewter tankard set worth $30.</p>",
+        "format": 1
+      },
+      "sort": 200000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    },
+    {
+      "_id": "oUTS5zS56uVdDPdd",
+      "_key": "!journal.pages!lWPLFDGaU3o6tymf.oUTS5zS56uVdDPdd",
+      "name": "7. Dormitory",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>Forty bunks in rows, collapsed into each other.  Two swarms of @UUID[Compendium.gurps-sunken-crown.bestiary.Actor.RoBf9wT7cy72ze09]{sinkhole rats} nest in the bedding and attack anyone who disturbs it.</p>",
+        "format": 1
+      },
+      "sort": 300000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    },
+    {
+      "_id": "tZ35pC7eL5ei4xFD",
+      "_key": "!journal.pages!lWPLFDGaU3o6tymf.tZ35pC7eL5ei4xFD",
+      "name": "8. Armory",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>Racks of rusted weapons.  Most are useless, but a Search roll turns up 3 serviceable medium shields and a crossbow with 10 bolts.  One suit of @UUID[Compendium.gurps-sunken-crown.bestiary.Actor.z75OgFki5l5cSkRL]{Gate Warden} armor stands dormant in an alcove.  It wakes and attacks if anyone takes the halberd from its hands.  The jammed Wyrm door is on the south wall.</p>",
+        "format": 1
+      },
+      "sort": 400000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    },
+    {
+      "_id": "RMTpGXodGCnFLZzi",
+      "_key": "!journal.pages!lWPLFDGaU3o6tymf.RMTpGXodGCnFLZzi",
+      "name": "9. Sergeants' Quarters",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>A locked door (Lockpicking, or a ST roll to force).  Inside are three cots, a strongbox holding $400 in old Varrow coin, and Sergeant Corvane's journal.  The journal says the ward tokens are kept in the Warden's Vestry (@UUID[Compendium.gurps-sunken-crown.lore.JournalEntry.ZpCoTgG4hmrJGDYz.JournalEntryPage.7V0UUKpXJeHoqoEF]{area 18}), and that \"@UUID[Compendium.gurps-sunken-crown.bestiary.Actor.bQ7qsBUBazTyNcaT]{the Gaoler} keeps the Long Stair key on its ring.\"</p>",
+        "format": 1
+      },
+      "sort": 500000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    },
+    {
+      "_id": "QX9A8fa7SBqKFprR",
+      "_key": "!journal.pages!lWPLFDGaU3o6tymf.QX9A8fa7SBqKFprR",
+      "name": "10. Latrine Shaft",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>A stone chute in the corner drops 40 feet into the cisterns of Level 2.  It's foul and slick: a Climbing roll to go down with a rope, or 1d×5 feet of fall if it fails.  The Lantern Company doesn't know it's a way down.</p>",
+        "format": 1
+      },
+      "sort": 600000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    }
+  ],
+  "folder": "7RA9BUfDg8BW0peS",
+  "sort": 300000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

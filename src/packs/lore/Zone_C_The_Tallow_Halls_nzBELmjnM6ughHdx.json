@@ -1,0 +1,146 @@
+{
+  "_id": "nzBELmjnM6ughHdx",
+  "_key": "!journal!nzBELmjnM6ughHdx",
+  "name": "Zone C: The Tallow Halls",
+  "pages": [
+    {
+      "_id": "lLCdkz3tfkCihA42",
+      "_key": "!journal.pages!nzBELmjnM6ughHdx.lLCdkz3tfkCihA42",
+      "name": "Overview",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>Behind the Crane door.  The old kitchens and chapel, home to the @UUID[Compendium.gurps-sunken-crown.bestiary.Actor.d5wXjW2TJcENYu2K]{Tallowmen}: pale, near-blind descendants of the citadel's servants, who survived the fall and never left.  They speak an old-fashioned form of the common tongue.</p>",
+        "format": 1
+      },
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    },
+    {
+      "_id": "2imal5fnTsSm3Ysn",
+      "_key": "!journal.pages!nzBELmjnM6ughHdx.2imal5fnTsSm3Ysn",
+      "name": "11. Great Kitchen",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>Three huge hearths, banked low, and about 20 @UUID[Compendium.gurps-sunken-crown.bestiary.Actor.d5wXjW2TJcENYu2K]{Tallowmen} living among them: old people, children, cooks and candle-makers.  A lookout by the Crane door spots anyone coming with a light.  Make a reaction roll.  Gifts of salt, food or lamp oil earn a +1 bonus; anyone wearing Lantern Company colors gets a -3 penalty.  Their speaker, <strong>Sallow</strong>, does the talking and takes visitors to the elder if things go well.</p>",
+        "format": 1
+      },
+      "sort": 200000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    },
+    {
+      "_id": "ZBM0EmBBKA6WUm1h",
+      "_key": "!journal.pages!nzBELmjnM6ughHdx.ZBM0EmBBKA6WUm1h",
+      "name": "12. Larders",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>Fungus beds grow on centuries of rotted grain, and a cold spring feeds a pool of blind white fish.  This is the @UUID[Compendium.gurps-sunken-crown.bestiary.Actor.d5wXjW2TJcENYu2K]{Tallowmen}'s food supply, and they defend it hard.  Behind a woven-reed screen in the back wall is <strong>the crawlway</strong>, a crack in the stone that leads down to cell 9 in the Undercells (@UUID[Compendium.gurps-sunken-crown.lore.JournalEntry.4cQltsRxkVr8VLXR.JournalEntryPage.ZJPk63wly8mBbq7Y]{area 22}).  It's tight: anyone carrying more than Light encumbrance can't fit, and the squeeze takes 10 minutes.</p>",
+        "format": 1
+      },
+      "sort": 300000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    },
+    {
+      "_id": "54e3zxxlb08h2FPs",
+      "_key": "!journal.pages!nzBELmjnM6ughHdx.54e3zxxlb08h2FPs",
+      "name": "13. Candle-works",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>Vats of rendered tallow, mostly from rats, and racks of fat yellow candles.  Each candle burns for 8 hours.  The @UUID[Compendium.gurps-sunken-crown.bestiary.Actor.d5wXjW2TJcENYu2K]{Tallowmen} trade them for anything from the surface.  They keep their own lights dim, and bright light dazzles them (see their stat block).</p>",
+        "format": 1
+      },
+      "sort": 400000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    },
+    {
+      "_id": "2WGjofhw52EuzX48",
+      "_key": "!journal.pages!nzBELmjnM6ughHdx.2WGjofhw52EuzX48",
+      "name": "14. Chapel of the Lantern",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>A shrine to the same faith as Mother Ashe's temple in town, but the @UUID[Compendium.gurps-sunken-crown.bestiary.Actor.d5wXjW2TJcENYu2K]{Tallowmen} have replaced its lantern icon with a bronze bell.  Every day they pray for the bell to stay silent.  A faded mural shows a crowned figure kneeling at the bottom of a shaft, holding out a cup to something that has no clear shape.</p>",
+        "format": 1
+      },
+      "sort": 500000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    },
+    {
+      "_id": "KeFcgDydkxFIiJjN",
+      "_key": "!journal.pages!nzBELmjnM6ughHdx.KeFcgDydkxFIiJjN",
+      "name": "15. Elder's Cell",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p><strong>Old Wick</strong>, the @UUID[Compendium.gurps-sunken-crown.bestiary.Actor.d5wXjW2TJcENYu2K]{Tallowmen}'s elder, is blind, sharp-witted and over 80.  She knows about the crawlway, @UUID[Compendium.gurps-sunken-crown.bestiary.Actor.bQ7qsBUBazTyNcaT]{the Gaoler} and the Capped Shaft, and she'll show the crawlway to delvers who do one of these:</p><ul><li>Bring back the bodies of the three Tallowmen the Lantern Company killed.  They hang outside the Toll Post as a warning.</li><li>Drive the Lantern Company out of the Gatehall.</li><li>Swear in the chapel never to open the Capped Shaft.</li></ul>",
+        "format": 1
+      },
+      "sort": 600000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    },
+    {
+      "_id": "c9UirZOgszYkmnDx",
+      "_key": "!journal.pages!nzBELmjnM6ughHdx.c9UirZOgszYkmnDx",
+      "name": "16. The Capped Shaft",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>A shaft 10 feet across, sealed with a bronze disc as thick as a man's hand.  Every hour or so, the bronze gives off a single soft note, like a bell rung far away.  The @UUID[Compendium.gurps-sunken-crown.bestiary.Actor.d5wXjW2TJcENYu2K]{Tallowmen} keep two fighters here at all times, and they attack anyone who tries to lift or damage the cap.  What's below is a campaign-level secret: the shaft drops past every level, and it's tied to the Bell-Well in Hollin's Ford.</p>",
+        "format": 1
+      },
+      "sort": 700000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    }
+  ],
+  "folder": "7RA9BUfDg8BW0peS",
+  "sort": 400000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}
