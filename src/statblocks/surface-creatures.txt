@@ -1,0 +1,153 @@
+The Sunken Crown - surface creature stat blocks
+Paste ONE block at a time (from the name line through its Notes line) into
+the Mook Generator's "Import Stat block" box.  After importing, set Title and
+Description by hand, then Test Mook and Create Mook.
+Plain ASCII only: the importer strips other characters.
+
+==============================================================================
+Grey Wolf
+ST: 9 HP: 9 Speed: 6.00
+DX: 12 Will: 10 Move: 9
+IQ: 4 Per: 13
+HT: 12 FP: 12 SM: 0
+Dodge: 9 Parry: 0 DR: 1
+Damage: 1d-2/1d-1
+Bite (14): 1d-2 cutting. Reach C.
+Traits: Discriminatory Smell; Night Vision 2; Quadruped; Wild Animal.
+Skills: Brawling-14; Stealth-13; Tracking-14.
+Notes: Hunts in packs of 1d+2.  Two or three circle to attack from the sides while one holds the front.  Hungry in winter, cautious otherwise.
+
+Title: Animal
+Description: A lean grey hunter with a winter coat gone ragged at the edges.
+
+==============================================================================
+Fen Boar
+ST: 14 HP: 15 Speed: 5.50
+DX: 10 Will: 12 Move: 8
+IQ: 4 Per: 12
+HT: 12 FP: 12 SM: 0
+Dodge: 8 Parry: 0 DR: 2
+Damage: 1d/2d
+Tusks (12): 1d+1 cutting. Reach C.
+Traits: Bad Temper; Hard to Kill 2; High Pain Threshold; Quadruped; Wild Animal.
+Skills: Brawling-12.
+Notes: Charges on sight and keeps fighting until it falls.  Usually alone or in pairs in Marrowfen.
+
+Title: Animal
+Description: A bristle-backed boar caked in fen mud, with yellow tusks as long as a hand.
+
+==============================================================================
+Black Bear
+ST: 16 HP: 20 Speed: 5.50
+DX: 10 Will: 11 Move: 7
+IQ: 4 Per: 12
+HT: 12 FP: 12 SM: +1
+Dodge: 8 Parry: 0 DR: 2
+Damage: 1d+1/2d+2
+Bite (12): 1d+1 cutting. Reach C.
+Claw (12): 1d+1 cutting. Reach C, 1.
+Traits: Discriminatory Smell; High Pain Threshold; Quadruped; Wild Animal.
+Skills: Brawling-12.
+Notes: Usually bluffs and backs off.  A sow with cubs does not.
+
+Title: Animal
+Description: A heavy black bear, grey at the muzzle, that stands up to look you over.
+
+==============================================================================
+Stoneback
+ST: 18 HP: 22 Speed: 5.50
+DX: 9 Will: 10 Move: 4
+IQ: 2 Per: 10
+HT: 13 FP: 13 SM: +1
+Dodge: 8 Parry: 0 DR: 5
+Damage: 1d+2/3d
+Bite (11): 1d+2 cutting. Reach C.
+Tail Sweep (11): 2d crushing. Reach 1, 2.
+Traits: Quadruped; Wild Animal.
+Skills: Brawling-11.
+Notes: A cow-sized armored lizard that grazes the tors.  DR 5 on the back, only DR 2 on the belly.  The tail sweep does knockback.  Only fights when cornered or when someone gets between it and its young.  A whole hide sells for $200 to the armorer in Hollin's Ford.
+
+Title: Animal
+Description: A cow-sized lizard with a back of grey, stony plates.
+
+==============================================================================
+Bog Lurker
+ST: 15 HP: 15 Speed: 6.00
+DX: 11 Will: 10 Move: 2
+IQ: 2 Per: 11
+HT: 13 FP: 13 SM: +1
+Dodge: 9 Parry: 0 DR: 1
+Damage: 1d+1/2d+1
+Bite (13): 1d+1 cutting. Reach C.
+Traits: Wild Animal.
+Skills: Stealth-15.
+Notes: A leech as long as a man, ambushing from the fen pools.  A bite latches on as a grapple.  Move 7 in water.  Stealth applies in water only.  Each turn after it latches on, it drains 1 HP and tries to drag its victim underwater with a Quick Contest of ST.  Fire or salt makes it let go.
+
+Title: Monster
+Description: A slick black leech as long as a man, with a ring of hooked teeth.
+
+==============================================================================
+Crown Raven Flock
+ST: 3 HP: 8 Speed: 7.00
+DX: 14 Will: 10 Move: 14
+IQ: 5 Per: 14
+HT: 10 FP: 10 SM: 0
+Dodge: 10 Parry: 0 DR: 0
+Damage: 1d-5/1d-5
+Pecking (12): 1d-2 cutting. Reach C.
+Traits: Flight; Mimicry; Swarm.
+Skills: Brawling-12; Mimicry-14.
+Notes: A swarm, not a single bird.  It attacks one target a turn and breaks up after taking 8 HP.  They rarely attack.  More often they sit on rocks and repeat, in a stolen voice, words spoken somewhere down in the dungeon.
+
+Title: Swarm
+Description: A croaking mass of ravens that never seems to leave the rim of the Crown.
+
+==============================================================================
+Bat Swarm
+ST: 2 HP: 10 Speed: 6.00
+DX: 12 Will: 8 Move: 8
+IQ: 3 Per: 12
+HT: 10 FP: 10 SM: 0
+Dodge: 9 Parry: 0 DR: 0
+Damage: 1d-6/1d-5
+Bites (12): 1d-3 cutting. Reach C.
+Traits: Flight; Night Vision 5; Swarm.
+Skills: Brawling-12.
+Notes: Everyone in the swarm's area takes the bite damage each turn and has -2 to all rolls while inside it.  Breaks up after taking 10 HP.  They pour out of the Raven Chimney every dusk.
+
+Title: Swarm
+Description: A shrieking cloud of bats boiling up out of the rocks at dusk.
+
+==============================================================================
+Hollow Man
+ST: 11 HP: 15 Speed: 5.25
+DX: 10 Will: 8 Move: 4
+IQ: 6 Per: 8
+HT: 11 FP: 11 SM: 0
+Dodge: 8 Parry: 8 DR: 1
+Damage: 1d-1/1d+1
+Mining Pick (12): 1d+2 impaling. Reach 1.
+Traits: Doesn't Breathe; Doesn't Eat or Drink; Doesn't Sleep; High Pain Threshold; Immunity to Metabolic Hazards; Indomitable; Unliving.
+Skills: Axe/Mace-12; Wrestling-12.
+Notes: A dead silver miner from the Miner's Adit on Gallow Tor.  Grabs with Wrestling to pin, then strikes with the pick.  A steady lantern held toward one forces a Will roll; if it fails, it will not step into the light that turn.  Sergeant Venn pays $50 for a skull.
+
+Title: Undead
+Description: A shrunken miner in rotted leathers, still gripping his pick.
+
+==============================================================================
+Culvert Bandit
+ST: 11 HP: 11 Speed: 5.50
+DX: 11 Will: 10 Move: 5
+IQ: 10 Per: 10
+HT: 11 FP: 11 SM: 0
+Dodge: 8 Parry: 9 Block: 9 DR: 2
+Damage: 1d-1/1d+1
+Shortsword (13): 1d+1 cutting or 1d impaling. Reach 1.
+Shield Bash (12): 1d-1 crushing. Reach 1.
+Short Bow (12): 1d-1 impaling. Ranged, with Acc 1, 1/2D 110, Max 165, Bulk -6.
+Traits: Greed.
+Skills: Bow-12; Broadsword-13; Shield-12; Stealth-11.
+Notes: Wears leather armor (DR included above) and carries a small shield.  Ambushes travelers from the road culverts.  The group runs when half of them are down.  Use the same stats for Lantern Company sellswords.
+
+Title: Bandit
+Description: A hard-faced road thief in stained leathers, shield on one arm.
