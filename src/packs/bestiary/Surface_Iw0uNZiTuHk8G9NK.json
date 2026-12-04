@@ -1,0 +1,23 @@
+{
+  "type": "Actor",
+  "folder": null,
+  "name": "Surface",
+  "color": null,
+  "sorting": "a",
+  "_id": "Iw0uNZiTuHk8G9NK",
+  "description": "",
+  "sort": 0,
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "gurps",
+    "systemVersion": "0.18.27",
+    "createdTime": 1796416866699,
+    "modifiedTime": 1796416866699,
+    "lastModifiedBy": "QMHRjvi4CK64aBSG",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!folders!Iw0uNZiTuHk8G9NK"
+}

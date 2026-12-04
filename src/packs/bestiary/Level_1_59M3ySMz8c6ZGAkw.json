@@ -1,0 +1,23 @@
+{
+  "type": "Actor",
+  "folder": null,
+  "name": "Level 1",
+  "color": null,
+  "sorting": "a",
+  "_id": "59M3ySMz8c6ZGAkw",
+  "description": "",
+  "sort": 0,
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "gurps",
+    "systemVersion": "0.18.27",
+    "createdTime": 1796416937477,
+    "modifiedTime": 1796416937477,
+    "lastModifiedBy": "QMHRjvi4CK64aBSG",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!folders!59M3ySMz8c6ZGAkw"
+}
