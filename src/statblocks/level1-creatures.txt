@@ -1,0 +1,87 @@
+The Sunken Crown - Level 1 (The Gate of Seven) creature stat blocks
+Paste ONE block at a time (from the name line through its Notes line) into
+the Mook Generator's "Import Stat block" box.  After importing, set Title and
+Description by hand, then Test Mook and Create Mook.
+Plain ASCII only.  See surface-creatures.txt for the importer quirks.
+Lantern Company sellswords use the Culvert Bandit; hollow men are in the surface file.
+
+==============================================================================
+Gate Warden
+ST: 14 HP: 18 Speed: 5.75
+DX: 11 Will: 12 Move: 5
+IQ: 6 Per: 10
+HT: 12 FP: 12 SM: 0
+Dodge: 8 Parry: 10 DR: 6
+Damage: 1d/2d
+Halberd (14): 2d+5 cutting. Reach 2, 3.
+Traits: Automaton; Doesn't Breathe; Doesn't Eat or Drink; Doesn't Sleep; High Pain Threshold; Immunity to Metabolic Hazards; Indomitable; Injury Tolerance (Homogenous); Unfazeable.
+Skills: Brawling-12; Polearm-14.
+Notes: An empty suit of plate driven by the citadel's wards.  It ignores anyone carrying a bronze ward token and attacks anyone else who crosses its ward line.  A brass seal on the breastplate holds the ward: a targeted attack on the seal is at a penalty of 5, and 6 or more damage to it ends the Warden for good.  It never follows anyone out of its zone.
+
+Title: Construct
+Description: An empty suit of bronze-trimmed plate, halberd in its gauntlets, a brass seal on its chest.
+
+==============================================================================
+Tallowman
+ST: 10 HP: 10 Speed: 5.50
+DX: 11 Will: 11 Move: 5
+IQ: 10 Per: 12
+HT: 11 FP: 11 SM: 0
+Dodge: 8 Parry: 8 DR: 0
+Damage: 1d-2/1d
+Cleaver (12): 1d cutting. Reach 1.
+Sling (11): 1d crushing. Ranged, with Acc 0, 1/2D 60, Max 100.
+Traits: Night Vision 5; Sense of Duty (Clan); Stubbornness.
+Skills: Axe/Mace-12; Sling-11; Stealth-12; Survival (Subterranean)-12.
+Notes: Speaks an old form of the common tongue.  Anything brighter than a candle dazzles them, giving a penalty of 3 to all their rolls.  Fights hard to defend the Larders and the Capped Shaft, and runs from anything else it can't win.
+
+Title: Tallowman
+Description: A pale, squinting figure in patched servants' livery, smelling of candle fat.
+
+==============================================================================
+Sinkhole Rat Swarm
+ST: 3 HP: 8 Speed: 6.00
+DX: 12 Will: 10 Move: 5
+IQ: 2 Per: 12
+HT: 12 FP: 12 SM: 0
+Dodge: 9 Parry: 0 DR: 0
+Damage: 1d-5/1d-5
+Bites (12): 1d-2 cutting. Reach C.
+Traits: Night Vision 3; Swarm; Wild Animal.
+Skills: Brawling-12; Stealth-12.
+Notes: A swarm, not a single animal.  It attacks everyone in its area each turn and breaks up after taking 8 HP.  Fire drives it back.
+
+Title: Swarm
+Description: A squealing carpet of rats the size of cats.
+
+==============================================================================
+Ash Crawler
+ST: 12 HP: 14 Speed: 6.00
+DX: 12 Will: 10 Move: 7
+IQ: 2 Per: 11
+HT: 12 FP: 12 SM: 1
+Dodge: 9 Parry: 0 DR: 3
+Damage: 1d-1/1d+2
+Bite (13): 1d-1 cutting. Reach C.
+Traits: Clinging; Horizontal; Night Vision 5; Wild Animal.
+Skills: Brawling-13; Climbing-14; Stealth-14.
+Notes: Hunts from ceilings and drops onto its prey.  Spotting it overhead takes a Perception roll at a penalty of 2.  A bite that gets through DR injects venom: the victim makes a HT roll or takes 1d toxic damage.
+
+Title: Monster
+Description: A centipede eight feet long, grey as ash, clinging to the ceiling.
+
+==============================================================================
+The Gaoler
+ST: 15 HP: 24 Speed: 6.00
+DX: 12 Will: 13 Move: 6
+IQ: 10 Per: 12
+HT: 12 FP: 12 SM: 0
+Dodge: 9 Parry: 11 DR: 4
+Damage: 1d+1/2d+1
+Mace (16): 2d+4 crushing. Reach 1.
+Traits: Bully; Doesn't Breathe; Doesn't Eat or Drink; Doesn't Sleep; High Pain Threshold; Immunity to Metabolic Hazards; Indomitable; Unfazeable; Unliving.
+Skills: Axe/Mace-16; Intimidation-14; Tracking-13; Wrestling-14.
+Notes: A huge, grey-skinned corpse in a rusted mail shirt, with a ring of iron keys at its belt.  The largest key opens the Long Stair.  It grapples lone victims and drags them back to the cells instead of killing them.  If destroyed, it rises again at the next dusk unless its key ring has been carried out of the Undercells.  A swarm of sinkhole rats follows it everywhere.
+
+Title: Undead
+Description: A huge grey corpse in rusted mail, a ring of iron keys clinking at its belt.
