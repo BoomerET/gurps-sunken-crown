@@ -1,11 +1,9 @@
 {
   "_id": "G8kraA4B7Y7ZdD9z",
-  "_key": "!journal!G8kraA4B7Y7ZdD9z",
   "name": "Premise and Assumptions",
   "pages": [
     {
       "_id": "Ntx4PSkAUl49BxWm",
-      "_key": "!journal.pages!G8kraA4B7Y7ZdD9z.Ntx4PSkAUl49BxWm",
       "name": "Premise",
       "type": "text",
       "title": {
@@ -20,7 +18,8 @@
       "ownership": {
         "default": -1
       },
-      "flags": {}
+      "flags": {},
+      "_key": "!journal.pages!G8kraA4B7Y7ZdD9z.Ntx4PSkAUl49BxWm"
     }
   ],
   "folder": null,
@@ -28,5 +27,7 @@
   "ownership": {
     "default": 0
   },
-  "flags": {}
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!G8kraA4B7Y7ZdD9z"
 }

@@ -1,11 +1,9 @@
 {
   "_id": "7IIwO4D8jctZwk9w",
-  "_key": "!journal!7IIwO4D8jctZwk9w",
   "name": "Rumors and Hooks",
   "pages": [
     {
       "_id": "oQ99mKcsATwcWkZI",
-      "_key": "!journal.pages!7IIwO4D8jctZwk9w.oQ99mKcsATwcWkZI",
       "name": "Rumors",
       "type": "text",
       "title": {
@@ -20,11 +18,11 @@
       "ownership": {
         "default": -1
       },
-      "flags": {}
+      "flags": {},
+      "_key": "!journal.pages!7IIwO4D8jctZwk9w.oQ99mKcsATwcWkZI"
     },
     {
       "_id": "qno6kUeaF4nbrFQU",
-      "_key": "!journal.pages!7IIwO4D8jctZwk9w.qno6kUeaF4nbrFQU",
       "name": "Starting Hooks",
       "type": "text",
       "title": {
@@ -39,7 +37,8 @@
       "ownership": {
         "default": -1
       },
-      "flags": {}
+      "flags": {},
+      "_key": "!journal.pages!7IIwO4D8jctZwk9w.qno6kUeaF4nbrFQU"
     }
   ],
   "folder": null,
@@ -47,5 +46,7 @@
   "ownership": {
     "default": 0
   },
-  "flags": {}
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!7IIwO4D8jctZwk9w"
 }

@@ -1,0 +1,566 @@
+{
+  "name": "Grey Wolf",
+  "type": "character",
+  "_id": "qvYlBCNDP1CY2ZO7",
+  "img": "icons/svg/mystery-man.svg",
+  "system": {
+    "attributes": {
+      "ST": {
+        "import": 9,
+        "value": 10,
+        "points": 0,
+        "dtype": "Number"
+      },
+      "DX": {
+        "import": 12,
+        "value": 10,
+        "points": 0,
+        "dtype": "Number"
+      },
+      "IQ": {
+        "import": 4,
+        "value": 10,
+        "points": 0,
+        "dtype": "Number"
+      },
+      "HT": {
+        "import": 12,
+        "value": 10,
+        "points": 0,
+        "dtype": "Number"
+      },
+      "WILL": {
+        "import": 10,
+        "value": 10,
+        "points": 0,
+        "dtype": "Number"
+      },
+      "PER": {
+        "import": 13,
+        "value": 10,
+        "points": 0,
+        "dtype": "Number"
+      },
+      "QN": {
+        "import": 10,
+        "value": 10,
+        "points": 0,
+        "dtype": "Number"
+      }
+    },
+    "HP": {
+      "value": 9,
+      "min": 0,
+      "max": 9,
+      "points": 0
+    },
+    "FP": {
+      "value": 12,
+      "min": 0,
+      "max": 12,
+      "points": 0
+    },
+    "QP": {
+      "value": 0,
+      "min": 0,
+      "max": 0,
+      "points": 0
+    },
+    "dodge": {
+      "value": 0,
+      "enc_level": 0
+    },
+    "basicmove": {
+      "value": 9,
+      "points": 0
+    },
+    "basicspeed": {
+      "value": 6,
+      "points": 0
+    },
+    "parry": 0,
+    "currentmove": 9,
+    "thrust": "1d-2",
+    "swing": "1d-1",
+    "frightcheck": 10,
+    "hearing": 13,
+    "tastesmell": 13,
+    "vision": 13,
+    "touch": 13,
+    "ads": {
+      "00000": {
+        "notes": "",
+        "pageref": "",
+        "contains": {},
+        "uuid": "",
+        "parentuuid": "",
+        "originalName": "",
+        "name": "Discriminatory Smell",
+        "points": 0,
+        "save": false,
+        "itemid": "",
+        "itemInfo": {},
+        "fromItem": "",
+        "addToQuickRoll": false,
+        "userdesc": "",
+        "note": ""
+      },
+      "00001": {
+        "notes": "",
+        "pageref": "",
+        "contains": {},
+        "uuid": "",
+        "parentuuid": "",
+        "originalName": "",
+        "name": "Night Vision 2",
+        "points": 0,
+        "save": false,
+        "itemid": "",
+        "itemInfo": {},
+        "fromItem": "",
+        "addToQuickRoll": false,
+        "userdesc": "",
+        "note": ""
+      },
+      "00002": {
+        "notes": "",
+        "pageref": "",
+        "contains": {},
+        "uuid": "",
+        "parentuuid": "",
+        "originalName": "",
+        "name": "Quadruped",
+        "points": 0,
+        "save": false,
+        "itemid": "",
+        "itemInfo": {},
+        "fromItem": "",
+        "addToQuickRoll": false,
+        "userdesc": "",
+        "note": ""
+      },
+      "00003": {
+        "notes": "",
+        "pageref": "",
+        "contains": {},
+        "uuid": "",
+        "parentuuid": "",
+        "originalName": "",
+        "name": "Wild Animal",
+        "points": 0,
+        "save": false,
+        "itemid": "",
+        "itemInfo": {},
+        "fromItem": "",
+        "addToQuickRoll": false,
+        "userdesc": "",
+        "note": ""
+      }
+    },
+    "languages": {},
+    "skills": {
+      "00000": {
+        "notes": "",
+        "pageref": "",
+        "contains": {},
+        "uuid": "",
+        "parentuuid": "",
+        "originalName": "",
+        "name": "Brawling",
+        "points": 0,
+        "save": false,
+        "itemid": "",
+        "itemInfo": {},
+        "fromItem": "",
+        "addToQuickRoll": false,
+        "import": "14",
+        "level": 0,
+        "type": "",
+        "relativelevel": "",
+        "modifierTags": "",
+        "consumeAction": false
+      },
+      "00001": {
+        "notes": "",
+        "pageref": "",
+        "contains": {},
+        "uuid": "",
+        "parentuuid": "",
+        "originalName": "",
+        "name": "Stealth",
+        "points": 0,
+        "save": false,
+        "itemid": "",
+        "itemInfo": {},
+        "fromItem": "",
+        "addToQuickRoll": false,
+        "import": "13",
+        "level": 0,
+        "type": "",
+        "relativelevel": "",
+        "modifierTags": "",
+        "consumeAction": false
+      },
+      "00002": {
+        "notes": "",
+        "pageref": "",
+        "contains": {},
+        "uuid": "",
+        "parentuuid": "",
+        "originalName": "",
+        "name": "Tracking",
+        "points": 0,
+        "save": false,
+        "itemid": "",
+        "itemInfo": {},
+        "fromItem": "",
+        "addToQuickRoll": false,
+        "import": "14",
+        "level": 0,
+        "type": "",
+        "relativelevel": "",
+        "modifierTags": "",
+        "consumeAction": false
+      }
+    },
+    "spells": {},
+    "money": {},
+    "traits": {
+      "title": "Animal",
+      "race": "",
+      "height": "",
+      "weight": "",
+      "age": "",
+      "birthday": "",
+      "religion": "",
+      "gender": "",
+      "eyes": "",
+      "hair": "",
+      "hand": "",
+      "skin": "",
+      "sizemod": "+0",
+      "techlevel": "",
+      "createdon": "Dec 04 2026",
+      "modifiedon": "",
+      "player": "",
+      "appearance": "A lean grey hunter, shoulder-high to a man's waist, with a winter coat gone ragged at the edges."
+    },
+    "totalpoints": {
+      "attributes": 0,
+      "ads": 0,
+      "disads": 0,
+      "quirks": 0,
+      "skills": 0,
+      "spells": 0,
+      "total": 150,
+      "unspent": 0,
+      "race": 0
+    },
+    "melee": {
+      "00000": {
+        "notes": "",
+        "pageref": "",
+        "contains": {},
+        "uuid": "",
+        "parentuuid": "",
+        "originalName": "",
+        "name": "Bite",
+        "import": "14",
+        "damage": "1d-2 cut",
+        "st": "",
+        "mode": "",
+        "level": "",
+        "modifierTags": "",
+        "extraAttacks": 0,
+        "consumeAction": true,
+        "weight": "",
+        "techlevel": "",
+        "cost": "",
+        "reach": "C",
+        "parry": "",
+        "block": "",
+        "baseParryPenalty": -4
+      }
+    },
+    "ranged": {},
+    "conditionalmods": {},
+    "hitlocations": {
+      "00000": {
+        "roll": "-",
+        "penalty": -9,
+        "where": "Eye"
+      },
+      "00001": {
+        "roll": "3-4",
+        "penalty": -7,
+        "where": "Skull"
+      },
+      "00002": {
+        "roll": "5",
+        "penalty": -5,
+        "where": "Face"
+      },
+      "00003": {
+        "roll": "6-7",
+        "penalty": -2,
+        "role": "limb",
+        "where": "Right Leg"
+      },
+      "00004": {
+        "roll": "8",
+        "penalty": -2,
+        "role": "limb",
+        "where": "Right Arm"
+      },
+      "00005": {
+        "roll": "9-10",
+        "penalty": 0,
+        "role": "chest",
+        "where": "Torso",
+        "import": "1"
+      },
+      "00006": {
+        "roll": "11",
+        "penalty": -3,
+        "role": "groin",
+        "where": "Groin"
+      },
+      "00007": {
+        "roll": "12",
+        "penalty": -2,
+        "role": "limb",
+        "where": "Left Arm"
+      },
+      "00008": {
+        "roll": "13-14",
+        "penalty": -2,
+        "role": "limb",
+        "where": "Left Leg"
+      },
+      "00009": {
+        "roll": "15",
+        "penalty": -4,
+        "role": "extremity",
+        "where": "Hand"
+      },
+      "00010": {
+        "roll": "16",
+        "penalty": -4,
+        "role": "extremity",
+        "where": "Foot"
+      },
+      "00011": {
+        "roll": "17-18",
+        "penalty": -5,
+        "where": "Neck"
+      },
+      "00012": {
+        "roll": "-",
+        "penalty": -3,
+        "where": "Vitals"
+      }
+    },
+    "encumbrance": {
+      "00000": {
+        "key": "enc0",
+        "level": 0,
+        "dodge": 9,
+        "weight": 0,
+        "move": 9,
+        "current": true
+      },
+      "00001": {
+        "key": "enc1",
+        "level": 1,
+        "dodge": 0,
+        "weight": 0,
+        "move": 0
+      },
+      "00002": {
+        "key": "enc2",
+        "level": 2,
+        "dodge": 0,
+        "weight": 0,
+        "move": 0
+      },
+      "00003": {
+        "key": "enc3",
+        "level": 3,
+        "dodge": 0,
+        "weight": 0,
+        "move": 0
+      },
+      "00004": {
+        "key": "enc4",
+        "level": 4,
+        "dodge": 0,
+        "weight": 0,
+        "move": 0
+      }
+    },
+    "notes": {
+      "00000": {
+        "notes": "Hunts in packs of 1d+2. Two or three circle to attack from the sides while one holds the front. Hungry in winter, cautious otherwise",
+        "pageref": "",
+        "contains": {},
+        "uuid": "",
+        "parentuuid": "",
+        "originalName": ""
+      }
+    },
+    "equipment": {
+      "carried": {},
+      "other": {}
+    },
+    "liftingmoving": {
+      "basiclift": "",
+      "carryonback": "",
+      "onehandedlift": "",
+      "runningshove": "",
+      "shiftslightly": "",
+      "shove": "",
+      "twohandedlift": ""
+    },
+    "reactions": {},
+    "additionalresources": {
+      "bodyplan": "humanoid",
+      "tracker": {}
+    },
+    "conditions": {
+      "usermods": [],
+      "actions": {
+        "maxActions": 1,
+        "maxBlocks": 1
+      }
+    },
+    "conditionalinjury": {
+      "RT": {
+        "value": 4,
+        "points": 0
+      },
+      "injury": {
+        "severity": "",
+        "daystoheal": 0
+      }
+    },
+    "currentdodge": 9,
+    "equippedparry": 0
+  },
+  "prototypeToken": {
+    "name": "Grey Wolf",
+    "displayName": 0,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "texture": {
+      "src": "icons/svg/mystery-man.svg",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 0,
+    "bar1": {
+      "attribute": "HP"
+    },
+    "bar2": {
+      "attribute": "FP"
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "flags": {},
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "ownership": {
+    "default": 0,
+    "QMHRjvi4CK64aBSG": 3
+  },
+  "flags": {
+    "core": {
+      "sheetClass": "gurps.GurpsActorNpcModernSheet"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "gurps",
+    "systemVersion": "0.18.27",
+    "createdTime": 1796410976044,
+    "modifiedTime": 1796410976057,
+    "lastModifiedBy": "QMHRjvi4CK64aBSG",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "sort": 0,
+  "_key": "!actors!qvYlBCNDP1CY2ZO7"
+}

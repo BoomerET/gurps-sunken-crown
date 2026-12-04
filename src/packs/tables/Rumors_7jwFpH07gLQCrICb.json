@@ -1,6 +1,5 @@
 {
   "_id": "7jwFpH07gLQCrICb",
-  "_key": "!tables!7jwFpH07gLQCrICb",
   "name": "Rumors",
   "description": "One per new player; more for a round of drinks and a Carousing roll.",
   "img": "icons/svg/d20-grey.svg",
@@ -10,7 +9,6 @@
   "results": [
     {
       "_id": "dFv2ugPKdNszX2Y1",
-      "_key": "!tables.results!7jwFpH07gLQCrICb.dFv2ugPKdNszX2Y1",
       "type": "text",
       "name": "The temple bell rang on its own the night the city sank",
       "description": "True.",
@@ -22,11 +20,11 @@
       ],
       "weight": 3,
       "drawn": false,
-      "flags": {}
+      "flags": {},
+      "_key": "!tables.results!7jwFpH07gLQCrICb.dFv2ugPKdNszX2Y1"
     },
     {
       "_id": "86SfOZYoYcCFBwoe",
-      "_key": "!tables.results!7jwFpH07gLQCrICb.86SfOZYoYcCFBwoe",
       "type": "text",
       "name": "Brannoc Tull found a crown down there and sold it in secret",
       "description": "False; he found a signet and kept it.",
@@ -38,11 +36,11 @@
       ],
       "weight": 2,
       "drawn": false,
-      "flags": {}
+      "flags": {},
+      "_key": "!tables.results!7jwFpH07gLQCrICb.86SfOZYoYcCFBwoe"
     },
     {
       "_id": "24Lhe9JIQrbx2w5e",
-      "_key": "!tables.results!7jwFpH07gLQCrICb.24Lhe9JIQrbx2w5e",
       "type": "text",
       "name": "The silver mine on Gallow Tor still has a rich seam nobody finished",
       "description": "True, past the hollow men.",
@@ -54,11 +52,11 @@
       ],
       "weight": 2,
       "drawn": false,
-      "flags": {}
+      "flags": {},
+      "_key": "!tables.results!7jwFpH07gLQCrICb.24Lhe9JIQrbx2w5e"
     },
     {
       "_id": "znMRZHa498k7Z3dH",
-      "_key": "!tables.results!7jwFpH07gLQCrICb.znMRZHa498k7Z3dH",
       "type": "text",
       "name": "Sergeant Venn pays $50 for a hollow man's skull",
       "description": "True.",
@@ -70,11 +68,11 @@
       ],
       "weight": 2,
       "drawn": false,
-      "flags": {}
+      "flags": {},
+      "_key": "!tables.results!7jwFpH07gLQCrICb.znMRZHa498k7Z3dH"
     },
     {
       "_id": "lebksUti7jTIJA4T",
-      "_key": "!tables.results!7jwFpH07gLQCrICb.lebksUti7jTIJA4T",
       "type": "text",
       "name": "The ravens talk in dead men's voices",
       "description": "True, but they repeat the living too.",
@@ -86,11 +84,11 @@
       ],
       "weight": 2,
       "drawn": false,
-      "flags": {}
+      "flags": {},
+      "_key": "!tables.results!7jwFpH07gLQCrICb.lebksUti7jTIJA4T"
     },
     {
       "_id": "lzMJWMUAcQQsYPQ5",
-      "_key": "!tables.results!7jwFpH07gLQCrICb.lzMJWMUAcQQsYPQ5",
       "type": "text",
       "name": "There's a back way in through the fen, if you can hold your breath",
       "description": "True (Drowned Culvert).",
@@ -102,11 +100,11 @@
       ],
       "weight": 2,
       "drawn": false,
-      "flags": {}
+      "flags": {},
+      "_key": "!tables.results!7jwFpH07gLQCrICb.lzMJWMUAcQQsYPQ5"
     },
     {
       "_id": "Pq29FpTEZ9RIdY3E",
-      "_key": "!tables.results!7jwFpH07gLQCrICb.Pq29FpTEZ9RIdY3E",
       "type": "text",
       "name": "King Aldric isn't dead; he's still down there, bargaining",
       "description": "Partly true.",
@@ -118,7 +116,8 @@
       ],
       "weight": 3,
       "drawn": false,
-      "flags": {}
+      "flags": {},
+      "_key": "!tables.results!7jwFpH07gLQCrICb.Pq29FpTEZ9RIdY3E"
     }
   ],
   "folder": null,
@@ -126,5 +125,6 @@
   "ownership": {
     "default": 0
   },
-  "flags": {}
+  "flags": {},
+  "_key": "!tables!7jwFpH07gLQCrICb"
 }

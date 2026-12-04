@@ -1,11 +1,9 @@
 {
   "_id": "DtE22vyL1DY6fOWi",
-  "_key": "!journal!DtE22vyL1DY6fOWi",
   "name": "The Varrow Hills",
   "pages": [
     {
       "_id": "5PCbJZELEip7huPf",
-      "_key": "!journal.pages!DtE22vyL1DY6fOWi.5PCbJZELEip7huPf",
       "name": "Overview",
       "type": "text",
       "title": {
@@ -20,11 +18,11 @@
       "ownership": {
         "default": -1
       },
-      "flags": {}
+      "flags": {},
+      "_key": "!journal.pages!DtE22vyL1DY6fOWi.5PCbJZELEip7huPf"
     },
     {
       "_id": "xGySR3Ezc5Gt3wxR",
-      "_key": "!journal.pages!DtE22vyL1DY6fOWi.xGySR3Ezc5Gt3wxR",
       "name": "Weather and Travel",
       "type": "text",
       "title": {
@@ -39,11 +37,11 @@
       "ownership": {
         "default": -1
       },
-      "flags": {}
+      "flags": {},
+      "_key": "!journal.pages!DtE22vyL1DY6fOWi.xGySR3Ezc5Gt3wxR"
     },
     {
       "_id": "qAM5HCjrpgV0ZxCn",
-      "_key": "!journal.pages!DtE22vyL1DY6fOWi.qAM5HCjrpgV0ZxCn",
       "name": "Hazards",
       "type": "text",
       "title": {
@@ -58,7 +56,8 @@
       "ownership": {
         "default": -1
       },
-      "flags": {}
+      "flags": {},
+      "_key": "!journal.pages!DtE22vyL1DY6fOWi.qAM5HCjrpgV0ZxCn"
     }
   ],
   "folder": null,
@@ -66,5 +65,7 @@
   "ownership": {
     "default": 0
   },
-  "flags": {}
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!DtE22vyL1DY6fOWi"
 }

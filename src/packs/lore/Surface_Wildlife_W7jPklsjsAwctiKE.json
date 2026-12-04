@@ -1,11 +1,9 @@
 {
   "_id": "W7jPklsjsAwctiKE",
-  "_key": "!journal!W7jPklsjsAwctiKE",
   "name": "Surface Wildlife",
   "pages": [
     {
       "_id": "CRBZtRMSprH9PKJx",
-      "_key": "!journal.pages!W7jPklsjsAwctiKE.CRBZtRMSprH9PKJx",
       "name": "Encounter Checks",
       "type": "text",
       "title": {
@@ -20,11 +18,11 @@
       "ownership": {
         "default": -1
       },
-      "flags": {}
+      "flags": {},
+      "_key": "!journal.pages!W7jPklsjsAwctiKE.CRBZtRMSprH9PKJx"
     },
     {
       "_id": "NwQ0ued1GuxHfZTw",
-      "_key": "!journal.pages!W7jPklsjsAwctiKE.NwQ0ued1GuxHfZTw",
       "name": "Grey wolf",
       "type": "text",
       "title": {
@@ -39,11 +37,11 @@
       "ownership": {
         "default": -1
       },
-      "flags": {}
+      "flags": {},
+      "_key": "!journal.pages!W7jPklsjsAwctiKE.NwQ0ued1GuxHfZTw"
     },
     {
       "_id": "W6B70evVELE7rKnO",
-      "_key": "!journal.pages!W7jPklsjsAwctiKE.W6B70evVELE7rKnO",
       "name": "Fen boar",
       "type": "text",
       "title": {
@@ -58,11 +56,11 @@
       "ownership": {
         "default": -1
       },
-      "flags": {}
+      "flags": {},
+      "_key": "!journal.pages!W7jPklsjsAwctiKE.W6B70evVELE7rKnO"
     },
     {
       "_id": "B13txRVtl9JMa0DL",
-      "_key": "!journal.pages!W7jPklsjsAwctiKE.B13txRVtl9JMa0DL",
       "name": "Black bear",
       "type": "text",
       "title": {
@@ -77,11 +75,11 @@
       "ownership": {
         "default": -1
       },
-      "flags": {}
+      "flags": {},
+      "_key": "!journal.pages!W7jPklsjsAwctiKE.B13txRVtl9JMa0DL"
     },
     {
       "_id": "Ee6Zy8oniqT2vEUS",
-      "_key": "!journal.pages!W7jPklsjsAwctiKE.Ee6Zy8oniqT2vEUS",
       "name": "Stoneback",
       "type": "text",
       "title": {
@@ -96,11 +94,11 @@
       "ownership": {
         "default": -1
       },
-      "flags": {}
+      "flags": {},
+      "_key": "!journal.pages!W7jPklsjsAwctiKE.Ee6Zy8oniqT2vEUS"
     },
     {
       "_id": "rIdreBMKIGItijHB",
-      "_key": "!journal.pages!W7jPklsjsAwctiKE.rIdreBMKIGItijHB",
       "name": "Bog lurker",
       "type": "text",
       "title": {
@@ -115,11 +113,11 @@
       "ownership": {
         "default": -1
       },
-      "flags": {}
+      "flags": {},
+      "_key": "!journal.pages!W7jPklsjsAwctiKE.rIdreBMKIGItijHB"
     },
     {
       "_id": "SkweNYK4YHVobXUM",
-      "_key": "!journal.pages!W7jPklsjsAwctiKE.SkweNYK4YHVobXUM",
       "name": "Crown raven flock",
       "type": "text",
       "title": {
@@ -134,11 +132,11 @@
       "ownership": {
         "default": -1
       },
-      "flags": {}
+      "flags": {},
+      "_key": "!journal.pages!W7jPklsjsAwctiKE.SkweNYK4YHVobXUM"
     },
     {
       "_id": "aCRj2F7tHNOTgZRD",
-      "_key": "!journal.pages!W7jPklsjsAwctiKE.aCRj2F7tHNOTgZRD",
       "name": "Bat swarm",
       "type": "text",
       "title": {
@@ -153,11 +151,11 @@
       "ownership": {
         "default": -1
       },
-      "flags": {}
+      "flags": {},
+      "_key": "!journal.pages!W7jPklsjsAwctiKE.aCRj2F7tHNOTgZRD"
     },
     {
       "_id": "q0EWNDs0mRS5TDTz",
-      "_key": "!journal.pages!W7jPklsjsAwctiKE.q0EWNDs0mRS5TDTz",
       "name": "Hollow man",
       "type": "text",
       "title": {
@@ -172,11 +170,11 @@
       "ownership": {
         "default": -1
       },
-      "flags": {}
+      "flags": {},
+      "_key": "!journal.pages!W7jPklsjsAwctiKE.q0EWNDs0mRS5TDTz"
     },
     {
       "_id": "2TyLws0iAtp99oNo",
-      "_key": "!journal.pages!W7jPklsjsAwctiKE.2TyLws0iAtp99oNo",
       "name": "Culvert bandit or Lantern Company sellsword",
       "type": "text",
       "title": {
@@ -191,7 +189,8 @@
       "ownership": {
         "default": -1
       },
-      "flags": {}
+      "flags": {},
+      "_key": "!journal.pages!W7jPklsjsAwctiKE.2TyLws0iAtp99oNo"
     }
   ],
   "folder": null,
@@ -199,5 +198,7 @@
   "ownership": {
     "default": 0
   },
-  "flags": {}
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!W7jPklsjsAwctiKE"
 }
