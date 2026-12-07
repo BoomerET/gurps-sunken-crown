@@ -1,11 +1,9 @@
 {
   "_id": "QoLA6iXdghGdttj7",
-  "_key": "!journal!QoLA6iXdghGdttj7",
   "name": "Zone A: The Gatehall",
   "pages": [
     {
       "_id": "tVl7FMY5uz0E07T7",
-      "_key": "!journal.pages!QoLA6iXdghGdttj7.tVl7FMY5uz0E07T7",
       "name": "Overview",
       "type": "text",
       "title": {
@@ -20,11 +18,30 @@
       "ownership": {
         "default": -1
       },
-      "flags": {}
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "system": {},
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "_key": "!journal.pages!QoLA6iXdghGdttj7.tVl7FMY5uz0E07T7"
     },
     {
       "_id": "BVNj5x25dNtjvXf0",
-      "_key": "!journal.pages!QoLA6iXdghGdttj7.BVNj5x25dNtjvXf0",
       "name": "1. Rim Landing",
       "type": "text",
       "title": {
@@ -39,11 +56,30 @@
       "ownership": {
         "default": -1
       },
-      "flags": {}
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "system": {},
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "_key": "!journal.pages!QoLA6iXdghGdttj7.BVNj5x25dNtjvXf0"
     },
     {
       "_id": "uhnY31PNbVUtFkPX",
-      "_key": "!journal.pages!QoLA6iXdghGdttj7.uhnY31PNbVUtFkPX",
       "name": "2. The Gate of Seven",
       "type": "text",
       "title": {
@@ -58,11 +94,30 @@
       "ownership": {
         "default": -1
       },
-      "flags": {}
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "system": {},
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "_key": "!journal.pages!QoLA6iXdghGdttj7.uhnY31PNbVUtFkPX"
     },
     {
       "_id": "U5dzGevYhnTBu4me",
-      "_key": "!journal.pages!QoLA6iXdghGdttj7.U5dzGevYhnTBu4me",
       "name": "3. Toll Post",
       "type": "text",
       "title": {
@@ -77,11 +132,30 @@
       "ownership": {
         "default": -1
       },
-      "flags": {}
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "system": {},
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "_key": "!journal.pages!QoLA6iXdghGdttj7.U5dzGevYhnTBu4me"
     },
     {
       "_id": "IyezrlfCHZ4bdPxf",
-      "_key": "!journal.pages!QoLA6iXdghGdttj7.IyezrlfCHZ4bdPxf",
       "name": "4. Guardroom",
       "type": "text",
       "title": {
@@ -96,11 +170,30 @@
       "ownership": {
         "default": -1
       },
-      "flags": {}
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "system": {},
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "_key": "!journal.pages!QoLA6iXdghGdttj7.IyezrlfCHZ4bdPxf"
     },
     {
       "_id": "7D9PrxdKMsm0tl32",
-      "_key": "!journal.pages!QoLA6iXdghGdttj7.7D9PrxdKMsm0tl32",
       "name": "5. Collapsed Barbican",
       "type": "text",
       "title": {
@@ -115,7 +208,27 @@
       "ownership": {
         "default": -1
       },
-      "flags": {}
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "system": {},
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "_key": "!journal.pages!QoLA6iXdghGdttj7.7D9PrxdKMsm0tl32"
     }
   ],
   "folder": "7RA9BUfDg8BW0peS",
@@ -123,5 +236,18 @@
   "ownership": {
     "default": 0
   },
-  "flags": {}
+  "flags": {},
+  "categories": [],
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": null,
+    "systemVersion": null,
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!journal!QoLA6iXdghGdttj7"
 }

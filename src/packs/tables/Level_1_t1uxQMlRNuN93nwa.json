@@ -1,6 +1,5 @@
 {
   "_id": "t1uxQMlRNuN93nwa",
-  "_key": "!folders!t1uxQMlRNuN93nwa",
   "name": "Level 1",
   "type": "RollTable",
   "folder": null,
@@ -8,5 +7,6 @@
   "sorting": "m",
   "description": "",
   "sort": 200000,
-  "flags": {}
+  "flags": {},
+  "_key": "!folders!t1uxQMlRNuN93nwa"
 }

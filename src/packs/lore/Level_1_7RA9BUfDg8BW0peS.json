@@ -1,6 +1,5 @@
 {
   "_id": "7RA9BUfDg8BW0peS",
-  "_key": "!folders!7RA9BUfDg8BW0peS",
   "name": "Level 1",
   "type": "JournalEntry",
   "folder": null,
@@ -8,5 +7,6 @@
   "sorting": "m",
   "description": "",
   "sort": 200000,
-  "flags": {}
+  "flags": {},
+  "_key": "!folders!7RA9BUfDg8BW0peS"
 }

@@ -1,6 +1,5 @@
 {
   "_id": "HusX0vlan9nz9M1P",
-  "_key": "!tables!HusX0vlan9nz9M1P",
   "name": "Level 1 Wandering Monsters",
   "description": "Roll when a Level 1 encounter check succeeds (every 30 minutes; 6 or less, or 8 or less after a loud fight or in the Undercells).",
   "img": "icons/svg/d20-grey.svg",
@@ -10,7 +9,6 @@
   "results": [
     {
       "_id": "etsKdGxaeCpsyxR4",
-      "_key": "!tables.results!HusX0vlan9nz9M1P.etsKdGxaeCpsyxR4",
       "type": "text",
       "name": "The Gaoler (1)",
       "description": "Out on patrol, with its rat swarm; it tries to drag one victim back to the Undercells. @UUID[Compendium.gurps-sunken-crown.bestiary.Actor.bQ7qsBUBazTyNcaT]{The Gaoler} and @UUID[Compendium.gurps-sunken-crown.bestiary.Actor.RoBf9wT7cy72ze09]{rat swarm}.",
@@ -21,11 +19,22 @@
       ],
       "weight": 1,
       "drawn": false,
-      "flags": {}
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!tables.results!HusX0vlan9nz9M1P.etsKdGxaeCpsyxR4"
     },
     {
       "_id": "4PSvTeOxxOtrtxz1",
-      "_key": "!tables.results!HusX0vlan9nz9M1P.4PSvTeOxxOtrtxz1",
       "type": "text",
       "name": "Gate Warden (1)",
       "description": "Wandered off its post; it attacks only if someone is carrying something taken from @UUID[Compendium.gurps-sunken-crown.lore.JournalEntry.ZpCoTgG4hmrJGDYz.JournalEntryPage.zw3Mb1u6PypvqY7U]{area 17} or 18. @UUID[Compendium.gurps-sunken-crown.bestiary.Actor.z75OgFki5l5cSkRL]{Gate Warden}.",
@@ -36,11 +45,22 @@
       ],
       "weight": 1,
       "drawn": false,
-      "flags": {}
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!tables.results!HusX0vlan9nz9M1P.4PSvTeOxxOtrtxz1"
     },
     {
       "_id": "qXTHtFD0KNssYkea",
-      "_key": "!tables.results!HusX0vlan9nz9M1P.qXTHtFD0KNssYkea",
       "type": "text",
       "name": "Ash crawler (1)",
       "description": "Drops from the ceiling. @UUID[Compendium.gurps-sunken-crown.bestiary.Actor.B4OLsHZHj2UMeiB7]{Ash Crawler}.",
@@ -51,11 +71,22 @@
       ],
       "weight": 1,
       "drawn": false,
-      "flags": {}
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!tables.results!HusX0vlan9nz9M1P.qXTHtFD0KNssYkea"
     },
     {
       "_id": "GklXgy7pkZdu8W7T",
-      "_key": "!tables.results!HusX0vlan9nz9M1P.GklXgy7pkZdu8W7T",
       "type": "text",
       "name": "Lantern Company squad (1d+1)",
       "description": "Pushing deeper; they demand to know what you've found. @UUID[Compendium.gurps-sunken-crown.bestiary.Actor.bSDSmRrJkePjU1W7]{Lantern Company sellswords}.",
@@ -66,11 +97,22 @@
       ],
       "weight": 1,
       "drawn": false,
-      "flags": {}
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!tables.results!HusX0vlan9nz9M1P.GklXgy7pkZdu8W7T"
     },
     {
       "_id": "fNoNNiBNroMXzjNi",
-      "_key": "!tables.results!HusX0vlan9nz9M1P.fNoNNiBNroMXzjNi",
       "type": "text",
       "name": "Sinkhole rats (1 swarm)",
       "description": "@UUID[Compendium.gurps-sunken-crown.bestiary.Actor.RoBf9wT7cy72ze09]{Sinkhole Rat Swarm}.",
@@ -81,11 +123,22 @@
       ],
       "weight": 1,
       "drawn": false,
-      "flags": {}
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!tables.results!HusX0vlan9nz9M1P.fNoNNiBNroMXzjNi"
     },
     {
       "_id": "i32Wgbkst6Jqwtju",
-      "_key": "!tables.results!HusX0vlan9nz9M1P.i32Wgbkst6Jqwtju",
       "type": "text",
       "name": "Tallowmen foragers (1d+1)",
       "description": "Gathering rats and fungus; they run from bright light. @UUID[Compendium.gurps-sunken-crown.bestiary.Actor.d5wXjW2TJcENYu2K]{Tallowmen}.",
@@ -96,11 +149,22 @@
       ],
       "weight": 1,
       "drawn": false,
-      "flags": {}
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!tables.results!HusX0vlan9nz9M1P.i32Wgbkst6Jqwtju"
     },
     {
       "_id": "Xs602zuJZtI63Ks9",
-      "_key": "!tables.results!HusX0vlan9nz9M1P.Xs602zuJZtI63Ks9",
       "type": "text",
       "name": "Sinkhole rats (1 swarm)",
       "description": "@UUID[Compendium.gurps-sunken-crown.bestiary.Actor.RoBf9wT7cy72ze09]{Sinkhole Rat Swarm}.",
@@ -111,11 +175,22 @@
       ],
       "weight": 1,
       "drawn": false,
-      "flags": {}
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!tables.results!HusX0vlan9nz9M1P.Xs602zuJZtI63Ks9"
     },
     {
       "_id": "knjG4WlpK6WXlpbc",
-      "_key": "!tables.results!HusX0vlan9nz9M1P.knjG4WlpK6WXlpbc",
       "type": "text",
       "name": "The bell",
       "description": "A single faint bronze note sounds through the walls.  Every Tallowman in earshot stops and prays.",
@@ -126,11 +201,22 @@
       ],
       "weight": 1,
       "drawn": false,
-      "flags": {}
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!tables.results!HusX0vlan9nz9M1P.knjG4WlpK6WXlpbc"
     },
     {
       "_id": "OeYurNq4ARREmSM9",
-      "_key": "!tables.results!HusX0vlan9nz9M1P.OeYurNq4ARREmSM9",
       "type": "text",
       "name": "Tallowmen (1d)",
       "description": "@UUID[Compendium.gurps-sunken-crown.bestiary.Actor.d5wXjW2TJcENYu2K]{Tallowmen}.",
@@ -141,11 +227,22 @@
       ],
       "weight": 1,
       "drawn": false,
-      "flags": {}
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!tables.results!HusX0vlan9nz9M1P.OeYurNq4ARREmSM9"
     },
     {
       "_id": "pB45fqUcGJExvsmD",
-      "_key": "!tables.results!HusX0vlan9nz9M1P.pB45fqUcGJExvsmD",
       "type": "text",
       "name": "Ash crawler (1)",
       "description": "@UUID[Compendium.gurps-sunken-crown.bestiary.Actor.B4OLsHZHj2UMeiB7]{Ash Crawler}.",
@@ -156,11 +253,22 @@
       ],
       "weight": 1,
       "drawn": false,
-      "flags": {}
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!tables.results!HusX0vlan9nz9M1P.pB45fqUcGJExvsmD"
     },
     {
       "_id": "TD6pe91Z778HeuBf",
-      "_key": "!tables.results!HusX0vlan9nz9M1P.TD6pe91Z778HeuBf",
       "type": "text",
       "name": "Lantern Company scouts (2)",
       "description": "Mapping; they'll trade information for coin. @UUID[Compendium.gurps-sunken-crown.bestiary.Actor.bSDSmRrJkePjU1W7]{Lantern Company sellswords}.",
@@ -171,11 +279,22 @@
       ],
       "weight": 1,
       "drawn": false,
-      "flags": {}
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!tables.results!HusX0vlan9nz9M1P.TD6pe91Z778HeuBf"
     },
     {
       "_id": "vHqTYSeJhEFMGgB6",
-      "_key": "!tables.results!HusX0vlan9nz9M1P.vHqTYSeJhEFMGgB6",
       "type": "text",
       "name": "Sinkhole rats (2 swarms)",
       "description": "@UUID[Compendium.gurps-sunken-crown.bestiary.Actor.RoBf9wT7cy72ze09]{Sinkhole Rat Swarm}.",
@@ -186,11 +305,22 @@
       ],
       "weight": 1,
       "drawn": false,
-      "flags": {}
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!tables.results!HusX0vlan9nz9M1P.vHqTYSeJhEFMGgB6"
     },
     {
       "_id": "c632g1FRCWyEZY8s",
-      "_key": "!tables.results!HusX0vlan9nz9M1P.c632g1FRCWyEZY8s",
       "type": "text",
       "name": "Rival delvers (1d+2)",
       "description": "Another crew from Rimcamp; could be friends or competition. @UUID[Compendium.gurps-sunken-crown.bestiary.Actor.bSDSmRrJkePjU1W7]{use the Culvert Bandit}.",
@@ -201,11 +331,22 @@
       ],
       "weight": 1,
       "drawn": false,
-      "flags": {}
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!tables.results!HusX0vlan9nz9M1P.c632g1FRCWyEZY8s"
     },
     {
       "_id": "bOmOLSxiRLPD5Zvq",
-      "_key": "!tables.results!HusX0vlan9nz9M1P.bOmOLSxiRLPD5Zvq",
       "type": "text",
       "name": "Hollow men (1d÷2)",
       "description": "Wandered up from Level 3. @UUID[Compendium.gurps-sunken-crown.bestiary.Actor.xXVaJblkCZQrJcEY]{Hollow men}.",
@@ -216,11 +357,22 @@
       ],
       "weight": 1,
       "drawn": false,
-      "flags": {}
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!tables.results!HusX0vlan9nz9M1P.bOmOLSxiRLPD5Zvq"
     },
     {
       "_id": "BU2OMP49q8qIDper",
-      "_key": "!tables.results!HusX0vlan9nz9M1P.BU2OMP49q8qIDper",
       "type": "text",
       "name": "Gate Wardens (2)",
       "description": "Patrolling in step; same rules as a roll of 4. @UUID[Compendium.gurps-sunken-crown.bestiary.Actor.z75OgFki5l5cSkRL]{Gate Wardens}.",
@@ -231,11 +383,22 @@
       ],
       "weight": 1,
       "drawn": false,
-      "flags": {}
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!tables.results!HusX0vlan9nz9M1P.BU2OMP49q8qIDper"
     },
     {
       "_id": "YguPDdHK37pvbYYE",
-      "_key": "!tables.results!HusX0vlan9nz9M1P.YguPDdHK37pvbYYE",
       "type": "text",
       "name": "Something from below (1)",
       "description": "A Level 2 creature that came up the Long Stair or the latrine shaft.",
@@ -246,7 +409,19 @@
       ],
       "weight": 1,
       "drawn": false,
-      "flags": {}
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!tables.results!HusX0vlan9nz9M1P.YguPDdHK37pvbYYE"
     }
   ],
   "folder": "t1uxQMlRNuN93nwa",
@@ -254,5 +429,17 @@
   "ownership": {
     "default": 0
   },
-  "flags": {}
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": null,
+    "systemVersion": null,
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!tables!HusX0vlan9nz9M1P"
 }

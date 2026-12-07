@@ -1,6 +1,5 @@
 {
   "_id": "qSMCoEE8v856j4R4",
-  "_key": "!folders!qSMCoEE8v856j4R4",
   "name": "Surface",
   "type": "JournalEntry",
   "folder": null,
@@ -8,5 +7,6 @@
   "sorting": "m",
   "description": "",
   "sort": 100000,
-  "flags": {}
+  "flags": {},
+  "_key": "!folders!qSMCoEE8v856j4R4"
 }
