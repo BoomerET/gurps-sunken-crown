@@ -33,6 +33,11 @@ $SUDO mkdir -p "$MOD"
 # Replace the packs outright: copying a LevelDB database over an older copy can corrupt it.
 $SUDO rm -rf "$MOD/packs"
 $SUDO cp -a module.json README.md LICENSE packs "$MOD"/
+# Map images and other files the scenes use.  Replaced outright, like the packs.
+if [[ -d assets ]]; then
+  $SUDO rm -rf "$MOD/assets"
+  $SUDO cp -a assets "$MOD"/
+fi
 $SUDO chown -R "$FOUNDRY_OWNER" "$MOD"
 snapshot_local "$SNAP"
 echo "Deployed to $MOD.  Launch the world to see the changes."
