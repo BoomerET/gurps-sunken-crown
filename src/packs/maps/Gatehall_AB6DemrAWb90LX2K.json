@@ -4,9 +4,9 @@
   "levels": [
     {
       "_id": "defaultLevel0000",
-      "name": "Gatehall_withStairsv3",
+      "name": "Gatehall",
       "background": {
-        "src": "worlds/the-sunken-crown-for-gurps/Gatehall_withStairsv3.webp",
+        "src": "modules/gurps-sunken-crown/assets/maps/gatehall.webp",
         "color": "#999999",
         "tint": "#ffffff",
         "alphaThreshold": 0.75
@@ -1656,13 +1656,13 @@
         3400,
         1400
       ],
-      "door": 0,
-      "light": 30,
-      "sight": 30,
+      "door": 1,
+      "light": 20,
+      "sight": 20,
       "threshold": {
-        "attenuation": true,
-        "light": 10,
-        "sight": 10,
+        "attenuation": false,
+        "light": null,
+        "sight": null,
         "sound": null
       },
       "_id": "3O84zFd9r8EaOtsV",
@@ -1684,13 +1684,13 @@
         3100,
         1250
       ],
-      "door": 0,
-      "light": 30,
-      "sight": 30,
+      "door": 1,
+      "light": 20,
+      "sight": 20,
       "threshold": {
-        "attenuation": true,
-        "light": 10,
-        "sight": 10,
+        "attenuation": false,
+        "light": null,
+        "sight": null,
         "sound": null
       },
       "_id": "8w9Ig1J23Do1d7wt",
@@ -1768,13 +1768,13 @@
         1750,
         600
       ],
-      "door": 0,
-      "light": 30,
-      "sight": 30,
+      "door": 1,
+      "light": 20,
+      "sight": 20,
       "threshold": {
-        "attenuation": true,
-        "light": 10,
-        "sight": 10,
+        "attenuation": false,
+        "light": null,
+        "sight": null,
         "sound": null
       },
       "_id": "2iyDtwAFuMypTe7l",
@@ -1784,7 +1784,7 @@
       "move": 20,
       "sound": 20,
       "dir": 0,
-      "ds": 0,
+      "ds": 2,
       "animation": null,
       "flags": {},
       "_key": "!scenes.walls!AB6DemrAWb90LX2K.2iyDtwAFuMypTe7l"
@@ -1796,13 +1796,13 @@
         1950,
         600
       ],
-      "door": 0,
-      "light": 30,
-      "sight": 30,
+      "door": 1,
+      "light": 20,
+      "sight": 20,
       "threshold": {
-        "attenuation": true,
-        "light": 10,
-        "sight": 10,
+        "attenuation": false,
+        "light": null,
+        "sight": null,
         "sound": null
       },
       "_id": "KHYnsRYifdDR83V3",
@@ -1812,7 +1812,7 @@
       "move": 20,
       "sound": 20,
       "dir": 0,
-      "ds": 0,
+      "ds": 2,
       "animation": null,
       "flags": {},
       "_key": "!scenes.walls!AB6DemrAWb90LX2K.KHYnsRYifdDR83V3"
@@ -1824,13 +1824,13 @@
         2150,
         600
       ],
-      "door": 0,
-      "light": 30,
-      "sight": 30,
+      "door": 1,
+      "light": 20,
+      "sight": 20,
       "threshold": {
-        "attenuation": true,
-        "light": 10,
-        "sight": 10,
+        "attenuation": false,
+        "light": null,
+        "sight": null,
         "sound": null
       },
       "_id": "PFR11PTs1m5ASwG2",
@@ -1852,13 +1852,13 @@
         2350,
         600
       ],
-      "door": 0,
-      "light": 30,
-      "sight": 30,
+      "door": 1,
+      "light": 20,
+      "sight": 20,
       "threshold": {
-        "attenuation": true,
-        "light": 10,
-        "sight": 10,
+        "attenuation": false,
+        "light": null,
+        "sight": null,
         "sound": null
       },
       "_id": "xqcAhmG3BKs6gq0H",
@@ -1880,13 +1880,13 @@
         2550,
         600
       ],
-      "door": 0,
-      "light": 30,
-      "sight": 30,
+      "door": 1,
+      "light": 20,
+      "sight": 20,
       "threshold": {
-        "attenuation": true,
-        "light": 10,
-        "sight": 10,
+        "attenuation": false,
+        "light": null,
+        "sight": null,
         "sound": null
       },
       "_id": "UK1U5SBvEJZNTZ5r",
@@ -1908,13 +1908,13 @@
         2750,
         600
       ],
-      "door": 0,
-      "light": 30,
-      "sight": 30,
+      "door": 1,
+      "light": 20,
+      "sight": 20,
       "threshold": {
-        "attenuation": true,
-        "light": 10,
-        "sight": 10,
+        "attenuation": false,
+        "light": null,
+        "sight": null,
         "sound": null
       },
       "_id": "9CsrT4a04rlxN27x",
@@ -1924,7 +1924,7 @@
       "move": 20,
       "sound": 20,
       "dir": 0,
-      "ds": 0,
+      "ds": 2,
       "animation": null,
       "flags": {},
       "_key": "!scenes.walls!AB6DemrAWb90LX2K.9CsrT4a04rlxN27x"
@@ -1936,13 +1936,13 @@
         2950,
         600
       ],
-      "door": 0,
-      "light": 30,
-      "sight": 30,
+      "door": 1,
+      "light": 20,
+      "sight": 20,
       "threshold": {
-        "attenuation": true,
-        "light": 10,
-        "sight": 10,
+        "attenuation": false,
+        "light": null,
+        "sight": null,
         "sound": null
       },
       "_id": "ul0usdba2TpHu2lS",
@@ -1952,7 +1952,7 @@
       "move": 20,
       "sound": 20,
       "dir": 0,
-      "ds": 0,
+      "ds": 2,
       "animation": null,
       "flags": {},
       "_key": "!scenes.walls!AB6DemrAWb90LX2K.ul0usdba2TpHu2lS"
@@ -2016,7 +2016,7 @@
   },
   "_id": "AB6DemrAWb90LX2K",
   "navigation": false,
-  "thumb": "worlds/the-sunken-crown-for-gurps/assets/scenes/thumb-ftRelHwkvOQTdPqXafEiNQ.webp",
+  "thumb": "modules/gurps-sunken-crown/assets/maps/gatehall.webp",
   "shiftX": 0,
   "shiftY": 0,
   "initial": {
