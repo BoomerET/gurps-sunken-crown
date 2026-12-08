@@ -419,34 +419,6 @@
     },
     {
       "c": [
-        3100,
-        1000,
-        3700,
-        1000
-      ],
-      "_id": "jm0XzVOqQCJJvu07",
-      "levels": [
-        "defaultLevel0000"
-      ],
-      "light": 20,
-      "move": 20,
-      "sight": 20,
-      "sound": 20,
-      "dir": 0,
-      "door": 0,
-      "ds": 0,
-      "threshold": {
-        "light": null,
-        "sight": null,
-        "sound": null,
-        "attenuation": false
-      },
-      "animation": null,
-      "flags": {},
-      "_key": "!scenes.walls!AB6DemrAWb90LX2K.jm0XzVOqQCJJvu07"
-    },
-    {
-      "c": [
         3400,
         1400,
         3400,
@@ -1956,6 +1928,90 @@
       "animation": null,
       "flags": {},
       "_key": "!scenes.walls!AB6DemrAWb90LX2K.ul0usdba2TpHu2lS"
+    },
+    {
+      "c": [
+        3100,
+        1000,
+        3550,
+        1000
+      ],
+      "_id": "jm0XzVOqQCJJvu07",
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "_key": "!scenes.walls!AB6DemrAWb90LX2K.jm0XzVOqQCJJvu07"
+    },
+    {
+      "c": [
+        3550,
+        1000,
+        3650,
+        1000
+      ],
+      "_id": "WNnZETmUrClUeZqj",
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 1,
+      "ds": 0,
+      "threshold": {
+        "attenuation": false,
+        "light": null,
+        "sight": null,
+        "sound": null
+      },
+      "animation": null,
+      "flags": {},
+      "_key": "!scenes.walls!AB6DemrAWb90LX2K.WNnZETmUrClUeZqj"
+    },
+    {
+      "c": [
+        3650,
+        1000,
+        3700,
+        1000
+      ],
+      "_id": "EYgq7Hu0zNYVoSzT",
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "_key": "!scenes.walls!AB6DemrAWb90LX2K.EYgq7Hu0zNYVoSzT"
     }
   ],
   "lights": [
