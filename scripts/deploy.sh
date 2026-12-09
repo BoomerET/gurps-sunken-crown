@@ -32,7 +32,20 @@ npm run build
 $SUDO mkdir -p "$MOD"
 # Replace the packs outright: copying a LevelDB database over an older copy can corrupt it.
 $SUDO rm -rf "$MOD/packs"
-$SUDO cp -a module.json README.md LICENSE packs "$MOD"/
+$SUDO cp -a README.md LICENSE packs "$MOD"/
+# Install module.json without its manifest and download URLs, so Foundry's
+# Update / Update All can never replace this working copy with a GitHub release.
+# The repo's module.json (and every release) keeps them.
+DEPLOY_MANIFEST="$(mktemp)"
+node -e '
+  const fs = require("fs");
+  const m = JSON.parse(fs.readFileSync("module.json", "utf8"));
+  delete m.manifest;
+  delete m.download;
+  fs.writeFileSync(process.argv[1], JSON.stringify(m, null, 2) + "\n");
+' "$DEPLOY_MANIFEST"
+$SUDO cp "$DEPLOY_MANIFEST" "$MOD/module.json"
+rm -f "$DEPLOY_MANIFEST"
 # Map images and other files the scenes use.  Replaced outright, like the packs.
 if [[ -d assets ]]; then
   $SUDO rm -rf "$MOD/assets"
